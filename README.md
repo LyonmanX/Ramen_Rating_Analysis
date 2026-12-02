@@ -6,6 +6,19 @@ The notebook is structured as a polished report with hidden code cells, clear se
 
 ---
 
+## Interactive Tableau Dashboard
+
+**[View the live dashboard on Tableau Public](https://public.tableau.com/app/profile/bryan.larison/viz/ramen_ratings_tableau/RamenDashboard)**
+
+[![Where the Best Instant Ramen Comes From: Tableau dashboard](figures/tableau_dashboard.png)](https://public.tableau.com/app/profile/bryan.larison/viz/ramen_ratings_tableau/RamenDashboard)
+
+A one-page summary of the analysis: KPI tiles, average rating by country, flavor keywords against the overall average, Top Ten placements by brand, and a packaging-style treemap.
+Click a country to highlight its Top Ten brands and filter the flavor and style charts to that country.
+
+The `tableau/` folder holds the workbook (`ramen_ratings_tableau.twb`), the data prep script (`prepare_tableau_data.py`, which applies the notebook's cleaning), the two CSVs it produces, and a step-by-step build guide (`DASHBOARD_GUIDE.md`).
+
+---
+
 ## Project Structure
 
 1. Importing Libraries  
@@ -130,6 +143,7 @@ This project demonstrates how data cleaning, visualization, and machine learning
 - Scikit‑learn  
 - WordCloud  
 - Jupyter Notebook  
+- Tableau  
 
 ---
 
