@@ -1,0 +1,2838 @@
+review_id,flavor,stars,country,style_group
+2580,No keyword,3.75,Japan,Cup
+2579,Spicy,1.0,Taiwan,Pack
+2578,Chicken,2.25,USA,Cup
+2577,No keyword,2.75,Taiwan,Pack
+2576,Curry / Tom yum,3.75,India,Pack
+2575,Spicy,4.75,South Korea,Pack
+2574,No keyword,4.0,Japan,Cup
+2573,No keyword,3.75,Japan,Tray
+2572,No keyword,0.25,Japan,Pack
+2571,Spicy,2.5,Singapore,Pack
+2570,Curry / Tom yum,5.0,Thailand,Pack
+2569,Pork,5.0,USA,Pack
+2568,Spicy,4.25,South Korea,Pack
+2567,Spicy,4.5,Japan,Bowl
+2567,Pork,4.5,Japan,Bowl
+2566,Pork,5.0,Hong Kong,Pack
+2565,No keyword,3.5,Singapore,Cup
+2564,No keyword,3.75,India,Pack
+2563,No keyword,5.0,USA,Pack
+2562,No keyword,4.0,Vietnam,Pack
+2561,No keyword,4.0,South Korea,Pack
+2560,No keyword,4.25,Hong Kong,Cup
+2559,Beef,5.0,USA,Pack
+2558,Spicy,5.0,Singapore,Cup
+2558,Seafood,5.0,Singapore,Cup
+2557,Miso,4.75,USA,Pack
+2556,Spicy,4.25,India,Pack
+2555,Spicy,4.25,South Korea,Bowl
+2554,Beef,3.5,Ghana,Pack
+2553,Pork,4.75,Japan,Bowl
+2552,Curry / Tom yum,5.0,Malaysia,Bowl
+2551,Curry / Tom yum,4.0,Singapore,Pack
+2550,No keyword,5.0,South Korea,Pack
+2549,Spicy,4.5,Indonesia,Pack
+2547,Spicy,4.0,China,Bowl
+2546,No keyword,3.75,Japan,Bowl
+2545,No keyword,5.0,Singapore,Pack
+2544,Chicken,1.5,USA,Other
+2543,Curry / Tom yum,5.0,Singapore,Cup
+2542,No keyword,1.5,Japan,Tray
+2541,Spicy,5.0,USA,Cup
+2541,Chicken,5.0,USA,Cup
+2540,Spicy,3.25,Taiwan,Pack
+2539,Pork,3.75,Hong Kong,Cup
+2538,Beef,5.0,USA,Cup
+2537,Seafood,5.0,Singapore,Cup
+2536,Beef,3.5,Ghana,Pack
+2535,Chicken,5.0,USA,Cup
+2534,No keyword,4.0,Japan,Pack
+2533,No keyword,5.0,South Korea,Pack
+2532,No keyword,4.75,Japan,Bowl
+2531,Beef,4.25,China,Pack
+2530,No keyword,2.0,South Korea,Pack
+2529,No keyword,4.5,Japan,Bowl
+2528,Chicken,5.0,Singapore,Pack
+2527,No keyword,0.0,Vietnam,Pack
+2526,No keyword,4.5,South Korea,Bowl
+2525,Curry / Tom yum,3.5,Japan,Pack
+2524,No keyword,5.0,Singapore,Pack
+2523,No keyword,4.5,South Korea,Pack
+2522,Curry / Tom yum,5.0,Japan,Pack
+2521,No keyword,4.5,Singapore,Pack
+2520,No keyword,5.0,Singapore,Cup
+2519,No keyword,1.0,South Korea,Tray
+2518,No keyword,4.0,Japan,Pack
+2517,No keyword,4.5,Japan,Bowl
+2516,Miso,3.5,Japan,Pack
+2515,Spicy,5.0,Taiwan,Bowl
+2515,Beef,5.0,Taiwan,Bowl
+2514,No keyword,4.5,Japan,Pack
+2513,Chicken,3.5,USA,Other
+2512,No keyword,5.0,Taiwan,Pack
+2511,No keyword,5.0,South Korea,Bowl
+2510,Curry / Tom yum,5.0,Malaysia,Pack
+2509,Spicy,3.5,India,Pack
+2508,No keyword,3.75,South Korea,Pack
+2507,No keyword,4.0,Indonesia,Pack
+2506,Chicken,3.75,Singapore,Pack
+2505,No keyword,3.5,Japan,Bowl
+2504,No keyword,3.0,South Korea,Pack
+2503,Spicy,0.0,China,Bowl
+2502,Chicken,1.5,Nigeria,Pack
+2501,No keyword,4.0,Taiwan,Pack
+2500,Curry / Tom yum,5.0,Malaysia,Other
+2499,Chicken,5.0,Singapore,Cup
+2498,Spicy,3.75,Germany,Pack
+2498,Beef,3.75,Germany,Pack
+2497,Spicy,3.75,Germany,Cup
+2496,No keyword,4.5,Germany,Pack
+2495,Chicken,3.75,Germany,Cup
+2494,Spicy,3.5,Germany,Pack
+2493,Curry / Tom yum,3.75,Germany,Cup
+2492,Spicy,3.75,Hungary,Pack
+2491,Chicken,5.0,Germany,Cup
+2490,Chicken,3.5,Germany,Pack
+2489,No keyword,3.0,Germany,Cup
+2488,Curry / Tom yum,3.75,Germany,Pack
+2487,Beef,4.5,Germany,Cup
+2486,Spicy,3.5,Germany,Pack
+2485,Seafood,3.0,Germany,Cup
+2484,No keyword,4.0,Germany,Pack
+2483,No keyword,5.0,South Korea,Bowl
+2482,Chicken,4.75,Taiwan,Pack
+2481,No keyword,3.75,South Korea,Cup
+2480,Pork,4.25,Japan,Bowl
+2479,Chicken,4.0,Malaysia,Pack
+2478,No keyword,5.0,Taiwan,Pack
+2477,No keyword,5.0,Taiwan,Pack
+2476,Spicy,4.0,South Korea,Bowl
+2475,Spicy,4.75,Japan,Bowl
+2474,No keyword,4.25,South Korea,Pack
+2473,Curry / Tom yum,2.0,Japan,Pack
+2472,No keyword,3.5,Taiwan,Pack
+2471,Seafood,5.0,Hong Kong,Cup
+2470,Spicy,3.75,USA,Pack
+2469,Curry / Tom yum,3.5,Singapore,Cup
+2468,No keyword,4.25,Japan,Cup
+2467,Curry / Tom yum,3.5,South Korea,Pack
+2466,No keyword,4.0,Hong Kong,Pack
+2465,Seafood,3.75,China,Cup
+2464,Spicy,2.0,South Korea,Bowl
+2464,Chicken,2.0,South Korea,Bowl
+2463,No keyword,3.25,Indonesia,Pack
+2462,Chicken,5.0,Taiwan,Bowl
+2461,No keyword,4.5,Japan,Pack
+2460,No keyword,5.0,USA,Bowl
+2459,Seafood,3.5,Japan,Pack
+2457,Chicken,3.5,Singapore,Pack
+2456,Spicy,4.25,Singapore,Pack
+2455,No keyword,5.0,Singapore,Cup
+2454,Beef,3.25,Singapore,Bowl
+2453,Spicy,4.5,Singapore,Pack
+2452,No keyword,5.0,Singapore,Bowl
+2451,Spicy,5.0,Singapore,Pack
+2450,Spicy,4.0,Singapore,Pack
+2449,No keyword,5.0,Singapore,Pack
+2448,Seafood,3.5,Singapore,Cup
+2447,No keyword,3.0,Singapore,Pack
+2446,Curry / Tom yum,5.0,Singapore,Cup
+2445,No keyword,4.25,Singapore,Pack
+2444,Spicy,5.0,Singapore,Bowl
+2443,Chicken,3.75,Singapore,Cup
+2442,Spicy,3.5,Mexico,Cup
+2441,No keyword,5.0,Japan,Other
+2440,Pork,4.5,China,Pack
+2439,Spicy,5.0,Taiwan,Bowl
+2439,Beef,5.0,Taiwan,Bowl
+2438,No keyword,5.0,Indonesia,Pack
+2437,Pork,4.5,Japan,Bowl
+2436,Pork,4.75,Hong Kong,Pack
+2435,No keyword,3.5,Vietnam,Pack
+2434,No keyword,4.25,Taiwan,Pack
+2433,No keyword,3.75,Japan,Cup
+2432,Spicy,3.5,Thailand,Bowl
+2432,Seafood,3.5,Thailand,Bowl
+2431,No keyword,3.75,USA,Bowl
+2430,No keyword,5.0,Malaysia,Pack
+2429,No keyword,4.0,Japan,Cup
+2428,Chicken,5.0,Taiwan,Bowl
+2427,Chicken,2.5,Japan,Pack
+2426,No keyword,0.0,USA,Cup
+2425,Seafood,5.0,Hong Kong,Cup
+2424,No keyword,3.75,South Korea,Pack
+2423,No keyword,3.5,Taiwan,Pack
+2422,No keyword,3.25,Mexico,Cup
+2421,No keyword,5.0,Taiwan,Pack
+2420,Spicy,3.75,China,Cup
+2420,Seafood,3.75,China,Cup
+2419,Curry / Tom yum,5.0,Japan,Other
+2418,No keyword,4.5,Japan,Tray
+2417,No keyword,3.75,Indonesia,Pack
+2416,Spicy,4.25,China,Bowl
+2416,Beef,4.25,China,Bowl
+2415,No keyword,5.0,Japan,Bowl
+2414,Curry / Tom yum,5.0,Taiwan,Bowl
+2413,Beef,2.5,Hong Kong,Cup
+2412,Seafood,3.25,USA,Pack
+2411,Chicken,3.75,USA,Pack
+2410,No keyword,3.75,USA,Pack
+2409,Seafood,3.5,USA,Pack
+2408,Chicken,3.75,USA,Pack
+2407,Spicy,4.5,Taiwan,Pack
+2406,Spicy,0.25,China,Pack
+2405,Spicy,4.0,Hong Kong,Cup
+2405,Seafood,4.0,Hong Kong,Cup
+2404,No keyword,5.0,Singapore,Pack
+2403,No keyword,4.75,USA,Bowl
+2402,No keyword,3.75,India,Pack
+2401,No keyword,5.0,China,Bowl
+2400,Seafood,5.0,Singapore,Cup
+2399,No keyword,4.0,Indonesia,Pack
+2398,Spicy,1.0,China,Tray
+2397,No keyword,4.0,South Korea,Bowl
+2396,Chicken,3.25,Fiji,Pack
+2395,Chicken,4.25,China,Pack
+2394,No keyword,3.75,Hong Kong,Cup
+2393,Miso,3.0,Japan,Pack
+2392,Curry / Tom yum,5.0,Malaysia,Bowl
+2391,Spicy,5.0,South Korea,Pack
+2391,Seafood,5.0,South Korea,Pack
+2390,Pork,3.75,Hong Kong,Cup
+2389,Chicken,4.0,USA,Cup
+2388,No keyword,4.25,China,Pack
+2387,No keyword,3.5,Hong Kong,Bowl
+2386,Curry / Tom yum,4.0,Fiji,Pack
+2385,Beef,4.75,Taiwan,Bowl
+2384,Beef,4.25,China,Pack
+2383,Beef,3.5,USA,Cup
+2382,No keyword,0.5,South Korea,Cup
+2381,Seafood,4.75,Hong Kong,Cup
+2380,Spicy,3.75,South Korea,Pack
+2380,Beef,3.75,South Korea,Pack
+2379,Spicy,2.5,USA,Cup
+2379,Seafood,2.5,USA,Cup
+2378,No keyword,4.5,Hong Kong,Pack
+2377,Curry / Tom yum,5.0,Malaysia,Other
+2376,Chicken,3.25,Thailand,Cup
+2375,Pork,5.0,Taiwan,Bowl
+2374,No keyword,4.5,Indonesia,Pack
+2373,No keyword,4.5,India,Pack
+2372,Spicy,4.0,China,Bowl
+2371,No keyword,3.5,Japan,Cup
+2370,No keyword,4.5,South Korea,Pack
+2369,Curry / Tom yum,4.25,South Korea,Pack
+2368,No keyword,3.75,South Korea,Pack
+2367,Spicy,4.0,South Korea,Pack
+2366,No keyword,5.0,South Korea,Pack
+2365,No keyword,5.0,South Korea,Pack
+2364,No keyword,4.0,South Korea,Pack
+2363,No keyword,4.0,South Korea,Pack
+2362,Spicy,4.0,China,Bowl
+2362,Beef,4.0,China,Bowl
+2361,Chicken,5.0,Hong Kong,Bowl
+2360,Chicken,2.0,India,Pack
+2359,No keyword,2.0,Japan,Cup
+2358,No keyword,4.0,China,Bowl
+2357,No keyword,5.0,Hong Kong,Bowl
+2356,Spicy,4.0,South Korea,Cup
+2356,Seafood,4.0,South Korea,Cup
+2355,No keyword,4.0,Japan,Pack
+2354,No keyword,5.0,Vietnam,Bowl
+2353,No keyword,4.0,Japan,Cup
+2352,Pork,1.0,Taiwan,Pack
+2351,No keyword,4.0,India,Pack
+2350,Seafood,4.0,Hong Kong,Cup
+2349,Chicken,3.0,Australia,Cup
+2348,No keyword,3.0,Japan,Pack
+2347,Pork,3.0,Hong Kong,Bowl
+2346,No keyword,1.0,Pakistan,Pack
+2345,No keyword,5.0,South Korea,Pack
+2344,No keyword,4.0,Mexico,Cup
+2343,No keyword,4.0,Mexico,Cup
+2342,No keyword,4.0,Mexico,Pack
+2341,No keyword,4.0,Mexico,Cup
+2340,No keyword,4.0,Mexico,Cup
+2339,No keyword,3.0,Mexico,Cup
+2338,No keyword,4.0,Mexico,Pack
+2337,No keyword,3.0,Mexico,Cup
+2336,No keyword,3.0,Mexico,Cup
+2335,No keyword,5.0,Mexico,Cup
+2334,No keyword,4.0,Mexico,Cup
+2333,No keyword,4.0,Mexico,Cup
+2332,No keyword,4.0,Mexico,Pack
+2331,Spicy,4.0,Mexico,Cup
+2330,No keyword,4.0,Taiwan,Pack
+2329,No keyword,5.0,India,Pack
+2328,Spicy,3.0,China,Pack
+2327,Spicy,4.0,USA,Cup
+2326,Pork,4.0,Hong Kong,Cup
+2325,Curry / Tom yum,4.0,Bangladesh,Pack
+2324,No keyword,5.0,South Korea,Pack
+2323,No keyword,5.0,Japan,Pack
+2322,Miso,3.0,Japan,Bowl
+2321,No keyword,5.0,Hong Kong,Bowl
+2320,No keyword,4.0,Japan,Cup
+2319,No keyword,3.5,South Korea,Bowl
+2318,Spicy,5.0,Taiwan,Pack
+2317,Seafood,4.0,Thailand,Bowl
+2317,Curry / Tom yum,4.0,Thailand,Bowl
+2316,Spicy,5.0,Japan,Cup
+2316,Chicken,5.0,Japan,Cup
+2316,Curry / Tom yum,5.0,Japan,Cup
+2315,Miso,3.0,USA,Bowl
+2314,Spicy,4.0,Hong Kong,Cup
+2314,Beef,4.0,Hong Kong,Cup
+2313,No keyword,3.5,Taiwan,Pack
+2312,No keyword,5.0,Taiwan,Pack
+2311,No keyword,3.8,Taiwan,Pack
+2310,Beef,4.0,Bangladesh,Pack
+2309,Seafood,4.0,Hong Kong,Cup
+2308,Chicken,4.0,Australia,Cup
+2307,No keyword,4.0,Mexico,Pack
+2306,Pork,4.0,Hong Kong,Cup
+2305,Chicken,4.0,Japan,Pack
+2304,Spicy,5.0,India,Pack
+2303,No keyword,3.0,Mexico,Pack
+2302,No keyword,5.0,Japan,Tray
+2301,Chicken,3.0,Australia,Cup
+2300,Spicy,4.0,Hong Kong,Pack
+2300,Seafood,4.0,Hong Kong,Pack
+2299,No keyword,3.0,Malaysia,Pack
+2298,Spicy,4.0,USA,Cup
+2298,Chicken,4.0,USA,Cup
+2297,Beef,3.0,China,Bowl
+2296,Chicken,3.0,Australia,Cup
+2295,Seafood,4.0,China,Cup
+2294,No keyword,4.0,Japan,Bowl
+2293,No keyword,5.0,Hong Kong,Pack
+2292,Spicy,5.0,China,Pack
+2291,No keyword,4.0,South Korea,Pack
+2290,Pork,5.0,Hong Kong,Pack
+2289,No keyword,4.0,Japan,Bowl
+2288,Curry / Tom yum,4.0,Hong Kong,Cup
+2287,No keyword,0.0,China,Pack
+2286,Chicken,4.0,Hong Kong,Bowl
+2285,Beef,3.0,Australia,Cup
+2284,Spicy,4.0,Hong Kong,Cup
+2283,Pork,5.0,Japan,Pack
+2282,No keyword,5.0,South Korea,Pack
+2281,Spicy,4.0,Hong Kong,Cup
+2281,Seafood,4.0,Hong Kong,Cup
+2280,Spicy,4.0,China,Pack
+2279,Spicy,5.0,Hong Kong,Bowl
+2279,Pork,5.0,Hong Kong,Bowl
+2278,No keyword,5.0,Japan,Pack
+2277,No keyword,3.0,USA,Bowl
+2276,Seafood,3.0,USA,Cup
+2275,Spicy,4.0,China,Pack
+2275,Beef,4.0,China,Pack
+2274,Beef,4.0,Australia,Cup
+2273,Spicy,4.0,Taiwan,Bowl
+2272,Spicy,4.0,Hong Kong,Bowl
+2271,No keyword,5.0,China,Pack
+2270,No keyword,4.0,South Korea,Pack
+2269,No keyword,4.0,India,Pack
+2268,No keyword,5.0,Hong Kong,Pack
+2267,Spicy,2.0,USA,Pack
+2266,No keyword,4.0,Thailand,Cup
+2265,No keyword,3.0,Japan,Cup
+2264,No keyword,1.0,Taiwan,Pack
+2263,Spicy,4.0,China,Pack
+2263,Beef,4.0,China,Pack
+2262,Curry / Tom yum,5.0,USA,Cup
+2261,No keyword,4.0,Japan,Bowl
+2260,No keyword,5.0,Taiwan,Pack
+2259,Beef,3.75,USA,Bowl
+2258,No keyword,4.3,Hong Kong,Bowl
+2257,No keyword,2.3,Hong Kong,Pack
+2256,Pork,3.0,USA,Bowl
+2255,No keyword,5.0,Japan,Tray
+2254,No keyword,3.0,Thailand,Cup
+2253,No keyword,4.0,Australia,Cup
+2252,No keyword,5.0,Japan,Bowl
+2251,No keyword,4.0,Mexico,Pack
+2250,Spicy,4.0,Hong Kong,Pack
+2250,Seafood,4.0,Hong Kong,Pack
+2249,No keyword,4.0,Taiwan,Pack
+2248,No keyword,5.0,USA,Cup
+2247,Miso,5.0,Japan,Bowl
+2246,No keyword,4.0,USA,Cup
+2245,Chicken,4.0,Hong Kong,Cup
+2244,Spicy,4.0,Hong Kong,Pack
+2244,Beef,4.0,Hong Kong,Pack
+2243,No keyword,4.0,Hong Kong,Cup
+2242,Beef,3.0,Canada,Cup
+2241,Spicy,4.0,Hong Kong,Pack
+2241,Beef,4.0,Hong Kong,Pack
+2240,No keyword,3.0,South Korea,Bowl
+2239,Chicken,4.0,USA,Cup
+2238,No keyword,1.0,Nepal,Pack
+2237,No keyword,5.0,Japan,Cup
+2236,Pork,4.0,Japan,Bowl
+2235,Seafood,4.0,Thailand,Bowl
+2235,Curry / Tom yum,4.0,Thailand,Bowl
+2234,No keyword,5.0,South Korea,Bowl
+2233,Seafood,4.0,Hong Kong,Cup
+2232,Spicy,5.0,Japan,Bowl
+2231,Chicken,4.0,Australia,Cup
+2230,Pork,4.0,Japan,Pack
+2229,Beef,4.0,Hong Kong,Pack
+2228,No keyword,5.0,Japan,Bowl
+2227,Chicken,4.0,USA,Pack
+2226,No keyword,3.0,Japan,Pack
+2225,Chicken,4.0,Hong Kong,Bowl
+2224,No keyword,4.0,India,Pack
+2223,Chicken,4.0,Singapore,Pack
+2222,Curry / Tom yum,5.0,Malaysia,Pack
+2221,Seafood,5.0,Japan,Cup
+2220,No keyword,5.0,South Korea,Pack
+2219,No keyword,1.0,Australia,Cup
+2218,Spicy,4.0,Taiwan,Pack
+2218,Pork,4.0,Taiwan,Pack
+2217,Spicy,5.0,Hong Kong,Pack
+2217,Seafood,5.0,Hong Kong,Pack
+2216,Spicy,3.0,Taiwan,Tray
+2215,Spicy,5.0,Singapore,Pack
+2214,No keyword,4.0,Japan,Bowl
+2213,Pork,4.0,Vietnam,Pack
+2212,No keyword,4.0,South Korea,Pack
+2211,Pork,3.0,Thailand,Cup
+2210,No keyword,4.0,Pakistan,Pack
+2209,Spicy,5.0,Hong Kong,Pack
+2209,Pork,5.0,Hong Kong,Pack
+2208,Chicken,0.0,USA,Pack
+2207,Pork,3.0,Hong Kong,Cup
+2206,Pork,5.0,Japan,Bowl
+2205,Pork,4.0,USA,Bowl
+2204,No keyword,4.0,Brazil,Cup
+2203,Spicy,4.0,USA,Bowl
+2203,Chicken,4.0,USA,Bowl
+2202,No keyword,4.0,Hong Kong,Cup
+2201,Chicken,2.0,UK,Cup
+2201,Curry / Tom yum,2.0,UK,Cup
+2200,No keyword,5.0,UK,Cup
+2199,Chicken,3.0,UK,Cup
+2198,No keyword,3.0,UK,Cup
+2197,Beef,5.0,UK,Cup
+2196,Seafood,3.3,UK,Cup
+2195,No keyword,5.0,Japan,Bowl
+2194,Chicken,4.0,Hong Kong,Pack
+2193,Chicken,3.0,Pakistan,Pack
+2192,Curry / Tom yum,5.0,Malaysia,Pack
+2191,No keyword,4.0,Taiwan,Pack
+2190,Pork,4.75,Japan,Bowl
+2189,No keyword,4.0,Hong Kong,Cup
+2188,Chicken,2.5,Australia,Cup
+2187,No keyword,5.0,South Korea,Pack
+2186,Seafood,4.0,China,Pack
+2185,Spicy,5.0,Japan,Pack
+2184,No keyword,2.75,Thailand,Bowl
+2183,No keyword,3.5,Thailand,Pack
+2182,No keyword,3.5,Thailand,Pack
+2181,Chicken,4.0,Thailand,Pack
+2180,Chicken,3.0,Thailand,Bowl
+2179,No keyword,5.0,Thailand,Pack
+2178,No keyword,4.0,Thailand,Pack
+2177,No keyword,4.0,Thailand,Pack
+2176,No keyword,5.0,Thailand,Pack
+2175,No keyword,4.0,Thailand,Pack
+2174,No keyword,5.0,Thailand,Cup
+2173,Beef,4.0,Thailand,Pack
+2172,No keyword,4.0,Thailand,Pack
+2171,No keyword,4.0,Thailand,Pack
+2170,No keyword,4.0,USA,Pack
+2169,No keyword,4.0,Singapore,Pack
+2168,Pork,5.0,Taiwan,Pack
+2167,No keyword,3.0,Canada,Cup
+2166,Beef,4.0,China,Pack
+2165,Spicy,3.0,Australia,Cup
+2164,Pork,5.0,Taiwan,Pack
+2163,No keyword,4.0,Japan,Bowl
+2162,Seafood,5.0,Taiwan,Pack
+2161,No keyword,5.0,South Korea,Pack
+2160,No keyword,5.0,Japan,Bowl
+2159,No keyword,3.0,Mexico,Pack
+2158,No keyword,5.0,Taiwan,Tray
+2157,Chicken,4.0,China,Pack
+2156,No keyword,2.0,Taiwan,Tray
+2155,Spicy,4.0,Taiwan,Pack
+2155,Miso,4.0,Taiwan,Pack
+2154,No keyword,4.0,Taiwan,Pack
+2153,No keyword,4.0,Taiwan,Pack
+2152,No keyword,5.0,Taiwan,Pack
+2151,No keyword,5.0,Taiwan,Pack
+2150,Spicy,3.0,Taiwan,Pack
+2150,Miso,3.0,Taiwan,Pack
+2149,No keyword,5.0,Taiwan,Pack
+2148,No keyword,5.0,Taiwan,Pack
+2147,Pork,3.0,USA,Cup
+2146,Chicken,3.0,Japan,Bowl
+2145,Pork,3.0,USA,Cup
+2144,No keyword,4.0,Brazil,Pack
+2143,Chicken,3.0,Vietnam,Pack
+2142,Spicy,4.0,USA,Bowl
+2142,Chicken,4.0,USA,Bowl
+2142,Miso,4.0,USA,Bowl
+2141,No keyword,5.0,Japan,Bowl
+2140,Seafood,5.0,South Korea,Bowl
+2139,No keyword,4.0,Hong Kong,Pack
+2138,No keyword,4.0,Hong Kong,Pack
+2137,Spicy,4.0,Hong Kong,Pack
+2137,Curry / Tom yum,4.0,Hong Kong,Pack
+2136,Beef,4.0,Hong Kong,Pack
+2135,Chicken,2.0,Hong Kong,Pack
+2134,Chicken,4.0,Hong Kong,Pack
+2133,Spicy,5.0,Japan,Bowl
+2132,Chicken,5.0,USA,Cup
+2131,Curry / Tom yum,4.0,Singapore,Pack
+2130,Beef,4.0,Hong Kong,Pack
+2129,Spicy,5.0,Malaysia,Pack
+2129,Curry / Tom yum,5.0,Malaysia,Pack
+2128,No keyword,4.0,Japan,Cup
+2127,Chicken,2.25,Australia,Cup
+2126,No keyword,5.0,Japan,Bowl
+2125,Curry / Tom yum,4.0,Singapore,Pack
+2124,Seafood,3.5,Thailand,Bowl
+2124,Curry / Tom yum,3.5,Thailand,Bowl
+2123,Seafood,5.0,Thailand,Cup
+2123,Curry / Tom yum,5.0,Thailand,Cup
+2122,No keyword,5.0,Thailand,Pack
+2121,No keyword,4.0,Thailand,Pack
+2120,Seafood,3.5,Thailand,Cup
+2120,Curry / Tom yum,3.5,Thailand,Cup
+2119,Pork,3.5,Thailand,Cup
+2118,Seafood,3.25,Thailand,Cup
+2118,Curry / Tom yum,3.25,Thailand,Cup
+2117,Seafood,4.0,Thailand,Bowl
+2116,Seafood,4.0,Thailand,Pack
+2116,Curry / Tom yum,4.0,Thailand,Pack
+2115,No keyword,4.0,Thailand,Cup
+2114,Pork,3.5,Thailand,Pack
+2113,Seafood,4.0,Thailand,Cup
+2112,Spicy,4.0,Thailand,Pack
+2112,Curry / Tom yum,4.0,Thailand,Pack
+2111,No keyword,3.75,Hong Kong,Cup
+2110,No keyword,3.0,Canada,Pack
+2109,No keyword,4.3,Taiwan,Pack
+2108,No keyword,1.0,Taiwan,Pack
+2107,No keyword,4.5,Brazil,Pack
+2106,No keyword,3.5,Japan,Pack
+2105,Chicken,3.0,USA,Pack
+2104,Spicy,4.0,South Korea,Bowl
+2103,Beef,0.0,USA,Pack
+2102,No keyword,5.0,Japan,Cup
+2101,No keyword,4.0,South Korea,Pack
+2100,No keyword,4.0,Singapore,Pack
+2099,No keyword,4.0,Japan,Bowl
+2098,Spicy,5.0,USA,Cup
+2097,No keyword,5.0,Malaysia,Pack
+2096,Pork,4.0,Japan,Bowl
+2095,No keyword,5.0,Singapore,Pack
+2094,Spicy,5.0,South Korea,Pack
+2094,Seafood,5.0,South Korea,Pack
+2093,No keyword,2.0,Taiwan,Pack
+2092,No keyword,4.0,Hong Kong,Pack
+2091,No keyword,5.0,Malaysia,Cup
+2090,No keyword,5.0,Hong Kong,Pack
+2089,Seafood,5.0,Hong Kong,Cup
+2089,Curry / Tom yum,5.0,Hong Kong,Cup
+2088,Beef,4.0,Hong Kong,Bowl
+2087,No keyword,4.0,Hong Kong,Pack
+2086,No keyword,5.0,Hong Kong,Pack
+2085,No keyword,5.0,Hong Kong,Bowl
+2084,Pork,5.0,Hong Kong,Pack
+2083,No keyword,5.0,Hong Kong,Pack
+2082,Pork,4.0,Hong Kong,Cup
+2081,Spicy,4.0,Hong Kong,Cup
+2081,Beef,4.0,Hong Kong,Cup
+2080,No keyword,4.0,Hong Kong,Pack
+2079,No keyword,5.0,Hong Kong,Cup
+2078,Beef,4.0,Hong Kong,Cup
+2078,Curry / Tom yum,4.0,Hong Kong,Cup
+2077,Spicy,5.0,Hong Kong,Cup
+2077,Seafood,5.0,Hong Kong,Cup
+2076,Pork,3.75,Hong Kong,Bowl
+2075,No keyword,4.5,Indonesia,Pack
+2074,No keyword,3.5,Mexico,Cup
+2073,Spicy,4.0,Canada,Pack
+2072,Beef,5.0,USA,Bowl
+2071,No keyword,5.0,Taiwan,Pack
+2070,No keyword,1.75,Japan,Bowl
+2069,No keyword,3.75,Hong Kong,Pack
+2068,Spicy,5.0,Australia,Pack
+2067,No keyword,4.5,South Korea,Pack
+2066,Pork,5.0,Japan,Pack
+2065,No keyword,3.0,Hong Kong,Pack
+2064,No keyword,5.0,USA,Pack
+2063,No keyword,3.25,Hong Kong,Pack
+2062,No keyword,3.75,Mexico,Pack
+2061,Seafood,4.25,Hong Kong,Tray
+2060,No keyword,5.0,Japan,Cup
+2059,Beef,2.5,Hong Kong,Pack
+2058,Seafood,3.75,Thailand,Pack
+2057,No keyword,3.75,Mexico,Cup
+2056,No keyword,0.0,USA,Pack
+2055,Pork,5.0,Japan,Bowl
+2054,No keyword,3.25,Australia,Cup
+2053,Chicken,3.75,USA,Cup
+2052,No keyword,3.5,Indonesia,Cup
+2051,Pork,3.5,China,Pack
+2050,Curry / Tom yum,5.0,Malaysia,Cup
+2049,No keyword,4.0,Mexico,Pack
+2048,Pork,3.8,Japan,Bowl
+2047,No keyword,5.0,Taiwan,Pack
+2046,No keyword,4.0,Malaysia,Pack
+2045,Chicken,3.5,Canada,Pack
+2044,No keyword,3.0,Hong Kong,Cup
+2043,Curry / Tom yum,5.0,Malaysia,Bowl
+2042,No keyword,4.3,Australia,Cup
+2041,No keyword,4.5,China,Pack
+2040,No keyword,5.0,Brazil,Cup
+2039,No keyword,5.0,Japan,Bowl
+2038,No keyword,1.5,Malaysia,Pack
+2037,No keyword,3.5,South Korea,Pack
+2036,No keyword,4.25,Taiwan,Pack
+2035,Curry / Tom yum,3.5,Japan,Cup
+2034,No keyword,3.25,Australia,Cup
+2033,Seafood,2.5,India,Pack
+2033,Chicken,2.5,India,Pack
+2032,Beef,3.75,Hong Kong,Bowl
+2031,Curry / Tom yum,5.0,Malaysia,Pack
+2030,Pork,3.75,Japan,Pack
+2029,Beef,2.0,Australia,Cup
+2028,No keyword,3.5,Mexico,Pack
+2027,Miso,5.0,Japan,Bowl
+2026,Curry / Tom yum,4.75,Malaysia,Cup
+2025,No keyword,2.0,UK,Cup
+2024,No keyword,2.5,UK,Cup
+2023,No keyword,0.0,UK,Cup
+2022,Curry / Tom yum,3.0,UK,Cup
+2021,No keyword,5.0,UK,Cup
+2020,Beef,3.5,China,Pack
+2019,Pork,3.75,Japan,Cup
+2018,Spicy,4.0,South Korea,Pack
+2017,No keyword,0.0,South Korea,Bowl
+2016,Chicken,3.5,Canada,Cup
+2015,No keyword,5.0,Malaysia,Pack
+2014,No keyword,4.5,Taiwan,Pack
+2013,Beef,3.5,Canada,Pack
+2012,No keyword,2.0,Thailand,Pack
+2011,No keyword,2.0,Australia,Pack
+2010,No keyword,3.75,Myanmar,Pack
+2009,No keyword,3.0,Netherlands,Cup
+2008,Spicy,3.5,China,Bowl
+2007,No keyword,3.75,USA,Pack
+2006,Beef,3.75,Hong Kong,Bowl
+2005,Spicy,4.5,Taiwan,Pack
+2004,No keyword,3.75,Japan,Bowl
+2003,Miso,5.0,Japan,Bowl
+2002,Curry / Tom yum,3.8,Japan,Cup
+2001,Seafood,4.0,Japan,Cup
+2000,No keyword,5.0,Japan,Bowl
+1999,Curry / Tom yum,5.0,Japan,Cup
+1998,No keyword,5.0,Japan,Bowl
+1997,Pork,4.3,Japan,Cup
+1996,No keyword,4.0,Japan,Cup
+1995,No keyword,5.0,Japan,Cup
+1994,Seafood,5.0,Japan,Bowl
+1993,Pork,5.0,Japan,Pack
+1992,No keyword,4.5,Japan,Cup
+1991,No keyword,5.0,Japan,Cup
+1990,No keyword,5.0,Japan,Cup
+1989,Curry / Tom yum,5.0,Malaysia,Pack
+1988,Chicken,3.5,Myanmar,Pack
+1987,No keyword,4.5,Japan,Bowl
+1986,No keyword,4.25,Taiwan,Pack
+1985,No keyword,5.0,Singapore,Pack
+1984,No keyword,5.0,Hong Kong,Cup
+1983,No keyword,4.0,Japan,Pack
+1982,Pork,4.0,China,Pack
+1981,Curry / Tom yum,5.0,Malaysia,Pack
+1980,Chicken,3.5,Australia,Cup
+1979,No keyword,3.0,Japan,Cup
+1978,Curry / Tom yum,5.0,Malaysia,Pack
+1977,Curry / Tom yum,5.0,Malaysia,Pack
+1976,Spicy,4.25,Japan,Pack
+1975,No keyword,3.25,Germany,Pack
+1974,Curry / Tom yum,5.0,South Korea,Pack
+1973,No keyword,4.25,Brazil,Pack
+1972,Spicy,2.75,Hong Kong,Pack
+1971,No keyword,3.5,Japan,Pack
+1970,Curry / Tom yum,5.0,Malaysia,Pack
+1969,Spicy,4.75,USA,Pack
+1968,Chicken,3.5,USA,Pack
+1967,No keyword,4.5,Japan,Pack
+1966,No keyword,3.75,Taiwan,Pack
+1965,Spicy,5.0,Malaysia,Pack
+1964,No keyword,5.0,Myanmar,Pack
+1963,No keyword,3.75,UK,Cup
+1962,Chicken,3.5,UK,Cup
+1961,Chicken,4.25,UK,Cup
+1960,Chicken,4.0,UK,Cup
+1959,No keyword,4.0,Japan,Pack
+1958,Curry / Tom yum,4.0,USA,Tray
+1957,Curry / Tom yum,4.0,Thailand,Cup
+1956,Spicy,0.0,Japan,Cup
+1955,No keyword,4.75,USA,Pack
+1954,Spicy,2.0,Netherlands,Pack
+1954,Chicken,2.0,Netherlands,Pack
+1953,Seafood,5.0,Singapore,Pack
+1952,Beef,3.75,Taiwan,Pack
+1951,Chicken,4.25,USA,Cup
+1950,No keyword,4.0,Japan,Pack
+1949,Seafood,3.5,Thailand,Pack
+1949,Curry / Tom yum,3.5,Thailand,Pack
+1948,Seafood,1.5,China,Pack
+1947,No keyword,5.0,Singapore,Pack
+1946,No keyword,4.75,Japan,Pack
+1945,No keyword,3.5,Bangladesh,Pack
+1944,Spicy,5.0,Taiwan,Pack
+1943,No keyword,5.0,Japan,Bowl
+1942,No keyword,3.5,Malaysia,Pack
+1941,No keyword,2.5,Netherlands,Pack
+1940,No keyword,5.0,Japan,Cup
+1939,Seafood,5.0,Myanmar,Pack
+1939,Curry / Tom yum,5.0,Myanmar,Pack
+1938,No keyword,5.0,Japan,Bowl
+1937,Chicken,3.75,Myanmar,Cup
+1936,Curry / Tom yum,1.0,USA,Pack
+1935,No keyword,3.75,Taiwan,Pack
+1934,Spicy,5.0,Taiwan,Pack
+1933,No keyword,4.5,Taiwan,Pack
+1932,No keyword,3.75,Taiwan,Pack
+1931,Chicken,3.75,Hungary,Pack
+1930,No keyword,0.25,Netherlands,Pack
+1929,Pork,3.5,Cambodia,Pack
+1928,Chicken,3.0,Thailand,Pack
+1927,Pork,3.5,Japan,Bowl
+1926,Spicy,4.0,USA,Bowl
+1926,Chicken,4.0,USA,Bowl
+1925,Chicken,5.0,Singapore,Pack
+1924,Beef,3.5,China,Pack
+1923,No keyword,0.5,Netherlands,Cup
+1922,No keyword,1.5,Indonesia,Cup
+1921,Chicken,3.5,USA,Cup
+1920,No keyword,0.75,Japan,Pack
+1919,No keyword,4.5,Japan,Bowl
+1918,Chicken,3.5,Netherlands,Pack
+1917,Spicy,0.25,USA,Tray
+1916,No keyword,3.0,Germany,Pack
+1915,No keyword,4.5,Japan,Bowl
+1914,Curry / Tom yum,5.0,Singapore,Pack
+1913,No keyword,0.0,USA,Bowl
+1912,Chicken,3.75,Myanmar,Pack
+1911,No keyword,5.0,Japan,Cup
+1910,No keyword,3.0,USA,Tray
+1909,Chicken,3.5,Hungary,Pack
+1908,Pork,4.75,Japan,Bowl
+1907,Curry / Tom yum,5.0,Singapore,Pack
+1906,Chicken,3.5,Vietnam,Pack
+1905,No keyword,3.5,Finland,Pack
+1904,No keyword,3.0,Hungary,Pack
+1903,Pork,4.5,Japan,Pack
+1902,Seafood,5.0,Myanmar,Pack
+1902,Curry / Tom yum,5.0,Myanmar,Pack
+1901,Spicy,5.0,Singapore,Pack
+1900,No keyword,5.0,Malaysia,Pack
+1899,Seafood,1.5,Netherlands,Pack
+1898,Spicy,3.0,China,Bowl
+1898,Seafood,3.0,China,Bowl
+1897,Curry / Tom yum,3.5,Japan,Cup
+1896,No keyword,3.5,Hungary,Pack
+1895,No keyword,5.0,Japan,Bowl
+1894,No keyword,2.75,Myanmar,Pack
+1893,No keyword,5.0,Japan,Cup
+1892,No keyword,4.0,South Korea,Pack
+1891,Chicken,3.5,USA,Cup
+1890,Beef,4.5,Japan,Pack
+1889,No keyword,2.75,Myanmar,Pack
+1888,No keyword,3.5,Singapore,Cup
+1887,No keyword,4.25,Singapore,Pack
+1886,Chicken,3.75,Singapore,Bowl
+1885,No keyword,3.0,Singapore,Pack
+1884,Spicy,4.5,Singapore,Bowl
+1883,No keyword,4.0,Singapore,Pack
+1882,Spicy,4.75,Singapore,Bowl
+1881,Chicken,3.5,Singapore,Pack
+1880,No keyword,3.75,Singapore,Bowl
+1879,Chicken,3.5,Singapore,Pack
+1878,Spicy,5.0,Singapore,Bowl
+1878,Curry / Tom yum,5.0,Singapore,Bowl
+1877,Spicy,4.5,Singapore,Pack
+1876,Chicken,3.75,Singapore,Pack
+1875,Chicken,5.0,USA,Pack
+1875,Pork,5.0,USA,Pack
+1874,No keyword,2.5,Malaysia,Pack
+1873,Chicken,0.0,Taiwan,Bowl
+1872,No keyword,5.0,Japan,Pack
+1871,Pork,3.75,Thailand,Cup
+1870,Beef,2.75,Hungary,Pack
+1869,Spicy,3.5,Germany,Pack
+1868,Pork,4.0,Japan,Bowl
+1867,Pork,4.0,Thailand,Bowl
+1866,Spicy,5.0,Malaysia,Pack
+1865,Seafood,3.5,Myanmar,Cup
+1865,Curry / Tom yum,3.5,Myanmar,Cup
+1864,Pork,5.0,USA,Pack
+1863,Beef,0.0,China,Pack
+1862,No keyword,3.75,Malaysia,Pack
+1861,Curry / Tom yum,0.5,Netherlands,Cup
+1860,No keyword,2.75,Japan,Cup
+1859,Chicken,5.0,Cambodia,Pack
+1859,Curry / Tom yum,5.0,Cambodia,Pack
+1858,No keyword,5.0,Japan,Bowl
+1857,No keyword,3.25,USA,Tray
+1856,No keyword,5.0,Indonesia,Cup
+1855,No keyword,3.0,Japan,Pack
+1854,No keyword,3.5,Myanmar,Pack
+1853,Seafood,3.5,Hungary,Pack
+1852,Spicy,3.25,USA,Bowl
+1851,No keyword,3.5,Japan,Pack
+1850,Miso,4.5,USA,Pack
+1849,No keyword,3.5,Malaysia,Pack
+1848,Curry / Tom yum,5.0,Malaysia,Pack
+1847,Spicy,3.0,Netherlands,Pack
+1846,Chicken,4.5,USA,Tray
+1845,Seafood,3.25,Bangladesh,Pack
+1844,No keyword,5.0,Japan,Bowl
+1843,No keyword,4.5,Taiwan,Pack
+1842,No keyword,5.0,Taiwan,Pack
+1841,Spicy,4.0,Taiwan,Pack
+1840,No keyword,3.25,Taiwan,Pack
+1839,Curry / Tom yum,5.0,Malaysia,Pack
+1838,No keyword,4.5,Malaysia,Pack
+1837,No keyword,5.0,Malaysia,Pack
+1836,Curry / Tom yum,5.0,Malaysia,Pack
+1835,No keyword,5.0,Malaysia,Pack
+1834,No keyword,5.0,Malaysia,Pack
+1833,Chicken,3.75,Malaysia,Pack
+1832,No keyword,3.5,Thailand,Pack
+1831,No keyword,4.0,Japan,Pack
+1830,No keyword,4.75,Taiwan,Pack
+1829,No keyword,5.0,Taiwan,Pack
+1828,No keyword,5.0,Taiwan,Pack
+1827,No keyword,5.0,South Korea,Pack
+1826,Beef,3.5,Cambodia,Pack
+1825,No keyword,4.5,China,Pack
+1824,No keyword,5.0,USA,Cup
+1823,Spicy,4.0,Malaysia,Pack
+1822,No keyword,3.5,Indonesia,Pack
+1821,Beef,3.25,USA,Bowl
+1820,No keyword,1.5,Taiwan,Bowl
+1819,No keyword,5.0,Thailand,Bowl
+1818,No keyword,4.5,Japan,Bowl
+1817,No keyword,4.0,Malaysia,Bowl
+1816,Beef,3.25,Vietnam,Bowl
+1815,No keyword,4.0,Japan,Pack
+1814,Curry / Tom yum,3.0,Netherlands,Pack
+1813,Curry / Tom yum,4.25,Germany,Pack
+1812,No keyword,4.25,China,Bowl
+1811,No keyword,3.5,Netherlands,Pack
+1810,Curry / Tom yum,5.0,Malaysia,Pack
+1809,Pork,4.75,Japan,Bowl
+1808,No keyword,3.5,Thailand,Cup
+1807,Curry / Tom yum,3.5,Thailand,Cup
+1806,No keyword,3.5,Malaysia,Pack
+1805,No keyword,4.0,Bangladesh,Pack
+1804,Seafood,4.75,Hungary,Pack
+1804,Curry / Tom yum,4.75,Hungary,Pack
+1803,Curry / Tom yum,4.0,Thailand,Pack
+1802,Beef,3.5,USA,Cup
+1801,Spicy,3.75,China,Pack
+1800,Spicy,0.25,USA,Cup
+1799,No keyword,2.5,USA,Bowl
+1798,No keyword,2.75,Netherlands,Pack
+1797,No keyword,3.5,Thailand,Pack
+1796,No keyword,4.75,Japan,Pack
+1795,No keyword,0.0,Canada,Pack
+1794,Chicken,3.0,Malaysia,Pack
+1793,No keyword,3.5,Malaysia,Pack
+1792,No keyword,3.5,Malaysia,Pack
+1791,No keyword,4.25,Malaysia,Pack
+1790,Spicy,4.5,Malaysia,Cup
+1789,No keyword,3.5,Malaysia,Pack
+1788,Curry / Tom yum,3.0,Malaysia,Cup
+1787,No keyword,4.0,Malaysia,Pack
+1786,No keyword,4.25,USA,Tray
+1785,No keyword,3.5,Malaysia,Cup
+1784,Pork,5.0,Japan,Pack
+1783,Seafood,4.5,Netherlands,Pack
+1783,Curry / Tom yum,4.5,Netherlands,Pack
+1782,Beef,0.0,Canada,Pack
+1781,No keyword,5.0,Malaysia,Bowl
+1780,No keyword,4.5,South Korea,Pack
+1779,No keyword,3.25,Taiwan,Pack
+1778,Spicy,5.0,China,Pack
+1778,Chicken,5.0,China,Pack
+1777,Spicy,3.5,China,Bowl
+1776,Spicy,5.0,China,Bowl
+1776,Chicken,5.0,China,Bowl
+1775,Spicy,4.25,China,Bowl
+1775,Beef,4.25,China,Bowl
+1774,Spicy,5.0,China,Pack
+1774,Pork,5.0,China,Pack
+1773,Pork,4.0,China,Bowl
+1772,Spicy,5.0,China,Pack
+1772,Beef,5.0,China,Pack
+1771,Beef,3.5,China,Bowl
+1770,Spicy,4.5,China,Bowl
+1770,Pork,4.5,China,Bowl
+1769,No keyword,5.0,Malaysia,Pack
+1768,Miso,5.0,Japan,Bowl
+1767,Seafood,4.0,Cambodia,Pack
+1767,Curry / Tom yum,4.0,Cambodia,Pack
+1766,No keyword,3.5,South Korea,Bowl
+1765,Seafood,3.5,USA,Cup
+1764,Curry / Tom yum,3.75,Finland,Pack
+1763,No keyword,4.5,Japan,Pack
+1762,No keyword,4.0,Taiwan,Pack
+1761,No keyword,1.0,USA,Bowl
+1760,No keyword,4.5,Japan,Bowl
+1759,No keyword,4.0,Thailand,Cup
+1758,No keyword,3.5,Malaysia,Pack
+1757,Beef,3.25,Netherlands,Pack
+1756,No keyword,4.25,Taiwan,Pack
+1755,Spicy,4.0,Bangladesh,Pack
+1754,Spicy,5.0,South Korea,Bowl
+1753,No keyword,3.5,USA,Bowl
+1752,No keyword,4.75,Japan,Pack
+1751,Spicy,5.0,Taiwan,Pack
+1750,No keyword,5.0,Indonesia,Cup
+1749,Curry / Tom yum,5.0,Thailand,Pack
+1748,Spicy,3.0,Canada,Cup
+1748,Chicken,3.0,Canada,Cup
+1747,Curry / Tom yum,3.5,Malaysia,Pack
+1746,No keyword,4.25,Japan,Bowl
+1745,No keyword,3.5,Netherlands,Pack
+1744,No keyword,5.0,Taiwan,Pack
+1743,Seafood,4.5,Myanmar,Pack
+1743,Curry / Tom yum,4.5,Myanmar,Pack
+1742,Curry / Tom yum,4.5,Malaysia,Pack
+1741,Chicken,2.5,USA,Bowl
+1740,Beef,4.25,China,Pack
+1739,No keyword,4.5,Japan,Bowl
+1738,Seafood,4.25,Thailand,Cup
+1738,Curry / Tom yum,4.25,Thailand,Cup
+1737,No keyword,3.75,Indonesia,Cup
+1736,No keyword,5.0,Malaysia,Pack
+1735,No keyword,4.0,China,Bowl
+1734,No keyword,4.25,Singapore,Pack
+1733,Beef,3.75,Germany,Pack
+1732,Seafood,3.25,Malaysia,Cup
+1731,Seafood,5.0,Cambodia,Pack
+1731,Curry / Tom yum,5.0,Cambodia,Pack
+1730,Pork,4.5,Taiwan,Pack
+1729,No keyword,2.75,Taiwan,Cup
+1728,No keyword,3.25,Japan,Bowl
+1727,No keyword,5.0,Taiwan,Bowl
+1726,No keyword,3.0,Vietnam,Bowl
+1725,No keyword,3.25,Taiwan,Pack
+1724,No keyword,3.5,Finland,Pack
+1723,Beef,3.75,China,Pack
+1722,Curry / Tom yum,4.5,Malaysia,Pack
+1721,No keyword,4.25,Indonesia,Pack
+1720,No keyword,5.0,Malaysia,Cup
+1719,Pork,2.5,Thailand,Bowl
+1718,No keyword,2.5,Vietnam,Cup
+1717,No keyword,4.0,Malaysia,Pack
+1716,No keyword,3.5,Myanmar,Pack
+1715,Pork,3.75,Thailand,Pack
+1714,Spicy,3.75,China,Pack
+1714,Seafood,3.75,China,Pack
+1713,No keyword,5.0,Malaysia,Pack
+1712,Miso,4.5,Japan,Pack
+1711,No keyword,4.0,Malaysia,Pack
+1710,Curry / Tom yum,5.0,Taiwan,Pack
+1709,Seafood,4.0,Hungary,Pack
+1708,No keyword,4.0,Malaysia,Pack
+1707,Spicy,3.5,Canada,Bowl
+1706,Spicy,4.75,Malaysia,Cup
+1705,No keyword,4.5,Malaysia,Pack
+1704,Spicy,3.75,China,Pack
+1703,Seafood,3.5,Thailand,Cup
+1703,Curry / Tom yum,3.5,Thailand,Cup
+1702,Seafood,2.75,Japan,Cup
+1701,No keyword,4.25,Japan,Pack
+1700,No keyword,4.0,Taiwan,Pack
+1699,No keyword,3.5,Malaysia,Pack
+1698,Chicken,4.0,USA,Cup
+1697,No keyword,5.0,Malaysia,Pack
+1696,Curry / Tom yum,5.0,Thailand,Cup
+1695,Seafood,5.0,Thailand,Cup
+1695,Curry / Tom yum,5.0,Thailand,Cup
+1694,No keyword,4.75,Thailand,Pack
+1693,No keyword,5.0,Myanmar,Cup
+1692,Chicken,3.25,Bangladesh,Pack
+1691,No keyword,3.5,Thailand,Cup
+1690,Spicy,4.0,China,Bowl
+1690,Beef,4.0,China,Bowl
+1689,Beef,5.0,China,Pack
+1688,No keyword,3.75,China,Bowl
+1687,No keyword,3.75,China,Pack
+1686,No keyword,3.5,China,Pack
+1685,No keyword,4.0,China,Pack
+1684,Chicken,4.5,China,Bowl
+1683,No keyword,5.0,China,Pack
+1682,Spicy,4.0,China,Pack
+1682,Beef,4.0,China,Pack
+1681,No keyword,3.75,China,Bowl
+1680,Curry / Tom yum,4.5,Malaysia,Pack
+1679,Beef,3.5,Taiwan,Bowl
+1678,Spicy,5.0,USA,Pack
+1677,No keyword,5.0,South Korea,Pack
+1676,Chicken,4.25,Malaysia,Pack
+1675,No keyword,4.5,China,Pack
+1674,No keyword,3.5,South Korea,Cup
+1673,Chicken,3.5,Taiwan,Pack
+1672,Spicy,3.25,Canada,Cup
+1672,Seafood,3.25,Canada,Cup
+1671,Curry / Tom yum,5.0,Malaysia,Pack
+1670,Chicken,3.75,Indonesia,Pack
+1669,No keyword,1.25,Vietnam,Cup
+1668,No keyword,3.5,Thailand,Cup
+1667,No keyword,5.0,Taiwan,Pack
+1666,Chicken,3.0,Vietnam,Cup
+1666,Curry / Tom yum,3.0,Vietnam,Cup
+1665,No keyword,1.5,Vietnam,Pack
+1664,No keyword,2.0,Malaysia,Pack
+1663,Spicy,4.0,Vietnam,Pack
+1662,Pork,5.0,Thailand,Pack
+1661,Beef,3.75,China,Cup
+1660,No keyword,3.0,Hong Kong,Pack
+1659,No keyword,2.75,Vietnam,Pack
+1658,No keyword,5.0,South Korea,Bowl
+1657,No keyword,2.75,Pakistan,Pack
+1656,Seafood,3.5,Thailand,Cup
+1655,Beef,3.0,China,Pack
+1654,Spicy,5.0,Malaysia,Pack
+1654,Curry / Tom yum,5.0,Malaysia,Pack
+1653,Curry / Tom yum,5.0,Malaysia,Pack
+1652,Curry / Tom yum,5.0,Malaysia,Pack
+1651,Chicken,3.75,Malaysia,Pack
+1650,No keyword,4.25,South Korea,Pack
+1649,Seafood,4.25,China,Pack
+1648,No keyword,4.25,Taiwan,Pack
+1647,Seafood,2.75,Canada,Cup
+1646,No keyword,4.0,Vietnam,Tray
+1645,Spicy,3.75,Philippines,Bowl
+1645,Seafood,3.75,Philippines,Bowl
+1644,No keyword,2.0,Malaysia,Bowl
+1643,No keyword,3.5,South Korea,Cup
+1642,Beef,0.25,Canada,Cup
+1641,No keyword,0.0,USA,Bowl
+1640,No keyword,2.0,Taiwan,Pack
+1639,No keyword,3.75,Malaysia,Cup
+1638,No keyword,5.0,Taiwan,Pack
+1637,No keyword,3.0,Germany,Pack
+1636,No keyword,3.25,Pakistan,Pack
+1635,No keyword,2.75,Thailand,Pack
+1634,No keyword,3.5,South Korea,Cup
+1633,Beef,3.5,Vietnam,Cup
+1632,No keyword,3.0,Malaysia,Pack
+1631,No keyword,4.0,Japan,Bowl
+1630,No keyword,2.5,China,Bowl
+1629,No keyword,3.5,Malaysia,Bowl
+1628,No keyword,0.0,Canada,Cup
+1627,Spicy,2.5,Taiwan,Bowl
+1627,Beef,2.5,Taiwan,Bowl
+1626,No keyword,2.75,Japan,Bowl
+1625,Spicy,5.0,Thailand,Bowl
+1625,Seafood,5.0,Thailand,Bowl
+1624,Pork,3.0,China,Pack
+1623,Curry / Tom yum,5.0,Malaysia,Pack
+1622,Spicy,4.0,USA,Pack
+1621,Pork,3.0,Japan,Bowl
+1620,No keyword,3.25,Malaysia,Pack
+1619,Curry / Tom yum,3.75,Singapore,Pack
+1618,Spicy,2.5,Taiwan,Pack
+1617,No keyword,5.0,Malaysia,Pack
+1616,Spicy,3.5,China,Pack
+1616,Beef,3.5,China,Pack
+1615,No keyword,4.0,China,Pack
+1614,Curry / Tom yum,5.0,Malaysia,Pack
+1613,No keyword,3.25,Japan,Bowl
+1612,Spicy,3.25,Pakistan,Pack
+1611,Seafood,4.0,Philippines,Bowl
+1610,No keyword,3.0,Vietnam,Pack
+1609,No keyword,0.25,Japan,Pack
+1608,No keyword,4.5,Malaysia,Pack
+1607,No keyword,2.75,Japan,Bowl
+1606,No keyword,4.0,Malaysia,Pack
+1605,No keyword,3.5,Hong Kong,Pack
+1604,No keyword,1.0,Japan,Pack
+1603,No keyword,5.0,Indonesia,Pack
+1602,Curry / Tom yum,3.5,Vietnam,Pack
+1601,No keyword,5.0,South Korea,Pack
+1600,Pork,5.0,Taiwan,Pack
+1599,No keyword,3.5,India,Pack
+1598,Seafood,4.0,Thailand,Cup
+1598,Curry / Tom yum,4.0,Thailand,Cup
+1597,Spicy,4.0,USA,Tray
+1597,Chicken,4.0,USA,Tray
+1596,Spicy,3.0,Malaysia,Pack
+1596,Curry / Tom yum,3.0,Malaysia,Pack
+1595,Spicy,5.0,China,Pack
+1595,Chicken,5.0,China,Pack
+1594,No keyword,2.25,Japan,Cup
+1593,No keyword,4.25,South Korea,Pack
+1592,No keyword,5.0,Taiwan,Pack
+1591,No keyword,3.5,Malaysia,Pack
+1590,No keyword,3.75,Malaysia,Pack
+1589,No keyword,3.75,Malaysia,Pack
+1588,No keyword,3.5,Malaysia,Pack
+1586,No keyword,3.75,Malaysia,Pack
+1585,Curry / Tom yum,5.0,Malaysia,Pack
+1584,No keyword,3.75,Malaysia,Pack
+1583,No keyword,4.0,Malaysia,Pack
+1582,Curry / Tom yum,4.0,Malaysia,Pack
+1581,Seafood,2.75,Vietnam,Pack
+1580,No keyword,3.75,South Korea,Pack
+1579,Curry / Tom yum,4.0,Malaysia,Pack
+1578,No keyword,4.0,Japan,Bowl
+1577,Pork,3.75,Thailand,Pack
+1576,No keyword,3.75,India,Pack
+1575,No keyword,5.0,South Korea,Bowl
+1574,No keyword,3.5,Taiwan,Pack
+1573,Curry / Tom yum,4.75,Malaysia,Bowl
+1572,Seafood,3.75,China,Pack
+1571,Curry / Tom yum,3.5,Malaysia,Pack
+1570,No keyword,5.0,Japan,Bowl
+1569,No keyword,4.0,Malaysia,Pack
+1568,Beef,3.5,Thailand,Cup
+1567,No keyword,4.25,Japan,Cup
+1566,Spicy,3.25,India,Cup
+1565,Chicken,2.5,Japan,Pack
+1564,Pork,3.0,Vietnam,Cup
+1563,No keyword,4.25,USA,Pack
+1562,No keyword,2.75,Singapore,Pack
+1561,Curry / Tom yum,4.5,Malaysia,Pack
+1560,Spicy,3.75,Thailand,Tray
+1560,Seafood,3.75,Thailand,Tray
+1559,Spicy,4.0,China,Pack
+1559,Beef,4.0,China,Pack
+1558,Beef,2.0,Canada,Cup
+1557,No keyword,3.5,Malaysia,Pack
+1556,Spicy,3.75,India,Pack
+1555,No keyword,3.5,UK,Pack
+1554,No keyword,3.0,Sweden,Pack
+1553,No keyword,3.75,Malaysia,Pack
+1552,No keyword,3.5,Thailand,Pack
+1551,Seafood,3.5,Japan,Bowl
+1551,Pork,3.5,Japan,Bowl
+1550,Curry / Tom yum,5.0,Malaysia,Pack
+1549,No keyword,5.0,Canada,Pack
+1548,Curry / Tom yum,3.75,Japan,Cup
+1547,Spicy,4.25,Taiwan,Bowl
+1547,Pork,4.25,Taiwan,Bowl
+1546,Beef,3.5,Hong Kong,Pack
+1545,Spicy,5.0,Malaysia,Pack
+1544,No keyword,1.5,USA,Tray
+1543,Spicy,3.75,India,Pack
+1542,Beef,2.5,Singapore,Cup
+1541,Pork,3.75,Taiwan,Pack
+1540,Beef,4.25,China,Pack
+1539,Spicy,3.5,Japan,Bowl
+1538,No keyword,4.5,Hong Kong,Pack
+1537,Spicy,3.75,Thailand,Pack
+1537,Curry / Tom yum,3.75,Thailand,Pack
+1536,Seafood,3.25,Vietnam,Pack
+1535,Pork,3.5,Hong Kong,Pack
+1534,Seafood,3.75,Malaysia,Pack
+1533,No keyword,3.75,Vietnam,Pack
+1532,No keyword,4.5,Philippines,Pack
+1531,Chicken,3.75,Philippines,Pack
+1530,Spicy,4.0,Philippines,Pack
+1530,Beef,4.0,Philippines,Pack
+1529,No keyword,4.0,Philippines,Pack
+1528,Chicken,3.25,Philippines,Cup
+1527,No keyword,4.5,Philippines,Pack
+1526,No keyword,3.75,Philippines,Pack
+1525,No keyword,3.75,Malaysia,Cup
+1524,Spicy,3.5,Singapore,Pack
+1523,Seafood,5.0,South Korea,Bowl
+1522,Seafood,3.25,Vietnam,Pack
+1521,No keyword,5.0,Japan,Tray
+1520,No keyword,3.0,Thailand,Pack
+1519,No keyword,3.5,India,Pack
+1518,No keyword,4.5,Malaysia,Pack
+1517,Spicy,3.5,Sweden,Pack
+1516,Miso,3.75,Japan,Pack
+1515,Seafood,4.0,South Korea,Pack
+1514,Seafood,4.5,Malaysia,Pack
+1514,Curry / Tom yum,4.5,Malaysia,Pack
+1513,Pork,4.0,Thailand,Pack
+1513,Curry / Tom yum,4.0,Thailand,Pack
+1512,No keyword,1.75,Hong Kong,Pack
+1511,No keyword,3.25,Taiwan,Pack
+1510,No keyword,3.25,Hong Kong,Pack
+1509,No keyword,3.5,Japan,Bowl
+1508,No keyword,5.0,Malaysia,Pack
+1507,No keyword,3.5,Singapore,Pack
+1506,Spicy,3.75,India,Pack
+1505,No keyword,3.25,Pakistan,Pack
+1504,Beef,4.25,China,Pack
+1503,Seafood,3.25,USA,Bowl
+1502,Pork,4.0,China,Pack
+1501,No keyword,3.25,Japan,Tray
+1500,Curry / Tom yum,5.0,Malaysia,Pack
+1499,Beef,3.25,Vietnam,Pack
+1498,Spicy,3.5,South Korea,Pack
+1497,Seafood,3.5,USA,Cup
+1496,Pork,4.5,China,Pack
+1495,No keyword,3.75,Malaysia,Cup
+1494,Chicken,3.5,Indonesia,Cup
+1493,No keyword,4.25,Japan,Bowl
+1492,Seafood,4.0,Thailand,Pack
+1492,Curry / Tom yum,4.0,Thailand,Pack
+1491,No keyword,3.75,South Korea,Pack
+1490,Spicy,3.5,Germany,Cup
+1489,No keyword,3.25,India,Pack
+1488,Spicy,5.0,Taiwan,Pack
+1487,No keyword,3.25,Sweden,Pack
+1486,Seafood,5.0,Taiwan,Pack
+1485,Spicy,5.0,USA,Pack
+1485,Pork,5.0,USA,Pack
+1484,No keyword,3.75,Malaysia,Pack
+1483,Spicy,4.0,Hong Kong,Pack
+1483,Beef,4.0,Hong Kong,Pack
+1482,No keyword,4.0,Japan,Pack
+1481,Chicken,3.5,China,Pack
+1480,No keyword,4.0,South Korea,Pack
+1479,Chicken,3.5,USA,Cup
+1478,No keyword,4.0,Thailand,Pack
+1477,No keyword,4.0,Thailand,Pack
+1476,Seafood,3.5,Germany,Pack
+1475,Chicken,3.25,Thailand,Cup
+1474,Seafood,4.0,Thailand,Pack
+1474,Curry / Tom yum,4.0,Thailand,Pack
+1473,Seafood,5.0,Thailand,Cup
+1473,Curry / Tom yum,5.0,Thailand,Cup
+1472,Chicken,3.75,Thailand,Pack
+1471,Seafood,5.0,Thailand,Pack
+1471,Curry / Tom yum,5.0,Thailand,Pack
+1470,Spicy,3.5,Thailand,Cup
+1469,Beef,3.25,Germany,Pack
+1468,Seafood,5.0,Thailand,Cup
+1467,No keyword,4.5,Thailand,Pack
+1466,Curry / Tom yum,5.0,Thailand,Pack
+1465,Seafood,3.5,Germany,Pack
+1465,Curry / Tom yum,3.5,Germany,Pack
+1464,Curry / Tom yum,4.75,Malaysia,Pack
+1463,No keyword,3.5,USA,Cup
+1462,No keyword,2.25,Taiwan,Bowl
+1461,No keyword,4.0,Singapore,Cup
+1460,Spicy,3.75,Singapore,Pack
+1460,Beef,3.75,Singapore,Pack
+1459,No keyword,4.0,Singapore,Cup
+1458,Beef,3.75,Singapore,Bowl
+1457,No keyword,3.75,Singapore,Pack
+1456,Chicken,3.5,Singapore,Cup
+1455,Seafood,3.75,Singapore,Pack
+1454,No keyword,4.0,Singapore,Cup
+1453,No keyword,5.0,Singapore,Pack
+1452,Spicy,3.75,Singapore,Bowl
+1452,Beef,3.75,Singapore,Bowl
+1451,Seafood,4.0,Singapore,Cup
+1450,No keyword,5.0,Singapore,Pack
+1449,Seafood,4.0,Singapore,Cup
+1449,Curry / Tom yum,4.0,Singapore,Cup
+1448,Beef,4.25,Singapore,Pack
+1447,Chicken,4.0,Singapore,Cup
+1446,No keyword,4.5,Japan,Tray
+1445,No keyword,5.0,Malaysia,Pack
+1444,No keyword,3.5,USA,Cup
+1443,Spicy,4.25,USA,Pack
+1442,No keyword,3.5,Singapore,Pack
+1441,Spicy,3.5,USA,Bowl
+1441,Chicken,3.5,USA,Bowl
+1440,Beef,3.0,Taiwan,Pack
+1439,No keyword,3.5,Malaysia,Pack
+1438,Miso,3.5,Japan,Pack
+1437,Chicken,3.0,Hong Kong,Pack
+1436,Beef,3.5,China,Cup
+1435,No keyword,4.0,Singapore,Pack
+1434,Spicy,3.5,Malaysia,Cup
+1433,Curry / Tom yum,3.75,Singapore,Pack
+1432,No keyword,5.0,Singapore,Pack
+1431,Spicy,5.0,Singapore,Pack
+1431,Curry / Tom yum,5.0,Singapore,Pack
+1430,No keyword,4.0,South Korea,Bowl
+1429,No keyword,3.5,Colombia,Pack
+1428,No keyword,3.0,Japan,Pack
+1427,Miso,3.75,USA,Bowl
+1426,No keyword,4.0,South Korea,Bowl
+1425,Curry / Tom yum,4.5,Malaysia,Pack
+1424,Curry / Tom yum,1.5,UK,Pack
+1423,Spicy,3.0,Vietnam,Pack
+1423,Seafood,3.0,Vietnam,Pack
+1422,Spicy,3.0,USA,Tray
+1422,Chicken,3.0,USA,Tray
+1421,No keyword,2.75,China,Cup
+1420,No keyword,3.75,Japan,Pack
+1419,Pork,3.5,Vietnam,Cup
+1419,Curry / Tom yum,3.5,Vietnam,Cup
+1418,Chicken,1.0,South Korea,Pack
+1417,No keyword,1.75,Taiwan,Pack
+1416,Miso,2.0,Japan,Pack
+1415,No keyword,0.5,Hong Kong,Pack
+1414,No keyword,5.0,South Korea,Pack
+1413,Curry / Tom yum,5.0,Taiwan,Pack
+1412,Pork,4.0,Hong Kong,Pack
+1411,No keyword,4.0,Taiwan,Pack
+1410,No keyword,3.25,Malaysia,Pack
+1409,Spicy,3.5,China,Pack
+1409,Beef,3.5,China,Pack
+1408,Chicken,3.5,Philippines,Cup
+1407,No keyword,5.0,USA,Pack
+1406,No keyword,3.75,Indonesia,Pack
+1405,No keyword,3.75,India,Pack
+1404,Seafood,4.0,Thailand,Cup
+1403,Chicken,0.5,UK,Cup
+1402,No keyword,3.75,Indonesia,Pack
+1401,No keyword,3.75,Japan,Tray
+1400,Spicy,3.75,South Korea,Pack
+1399,No keyword,3.75,Vietnam,Bowl
+1398,No keyword,3.0,Singapore,Pack
+1397,Seafood,4.0,Taiwan,Pack
+1396,No keyword,4.75,Japan,Pack
+1395,Curry / Tom yum,4.25,USA,Bowl
+1394,No keyword,4.5,South Korea,Pack
+1393,Curry / Tom yum,4.25,Malaysia,Pack
+1392,Miso,4.0,USA,Pack
+1391,Chicken,3.5,Pakistan,Pack
+1390,No keyword,4.75,Indonesia,Pack
+1389,Curry / Tom yum,1.75,UK,Pack
+1388,No keyword,3.75,South Korea,Pack
+1387,No keyword,4.0,Japan,Pack
+1386,No keyword,4.5,Japan,Pack
+1385,No keyword,3.75,Japan,Pack
+1384,No keyword,3.0,Japan,Pack
+1383,No keyword,4.75,Japan,Pack
+1382,No keyword,4.75,Japan,Pack
+1381,Curry / Tom yum,5.0,Japan,Pack
+1380,No keyword,3.75,Japan,Pack
+1379,No keyword,4.0,Japan,Pack
+1378,No keyword,5.0,Japan,Pack
+1377,Spicy,4.25,Japan,Pack
+1376,No keyword,3.75,Japan,Pack
+1375,No keyword,4.0,Japan,Pack
+1374,Spicy,3.25,Japan,Pack
+1373,Beef,2.0,UK,Cup
+1372,No keyword,3.75,South Korea,Cup
+1371,No keyword,0.0,Canada,Cup
+1370,No keyword,3.25,Thailand,Pack
+1369,No keyword,3.25,Taiwan,Pack
+1368,No keyword,3.0,Germany,Cup
+1367,No keyword,1.5,UK,Pack
+1366,Beef,4.25,USA,Cup
+1365,Spicy,3.5,Hong Kong,Bowl
+1365,Beef,3.5,Hong Kong,Bowl
+1364,Pork,1.75,China,Bowl
+1363,No keyword,2.75,Hong Kong,Pack
+1362,Curry / Tom yum,3.5,Malaysia,Pack
+1361,No keyword,5.0,Malaysia,Pack
+1360,No keyword,3.75,Malaysia,Pack
+1359,Curry / Tom yum,5.0,Malaysia,Cup
+1358,No keyword,4.0,Malaysia,Pack
+1357,Spicy,5.0,Malaysia,Cup
+1356,Spicy,3.25,Malaysia,Pack
+1356,Chicken,3.25,Malaysia,Pack
+1355,Chicken,3.25,Malaysia,Pack
+1354,No keyword,4.75,Malaysia,Cup
+1353,No keyword,3.75,Malaysia,Pack
+1352,No keyword,3.75,Malaysia,Pack
+1351,Chicken,4.0,Malaysia,Pack
+1350,Curry / Tom yum,5.0,Malaysia,Pack
+1349,No keyword,4.5,Malaysia,Cup
+1348,No keyword,3.75,Malaysia,Pack
+1347,Spicy,4.0,South Korea,Pack
+1346,No keyword,3.75,Japan,Pack
+1345,No keyword,2.25,USA,Pack
+1344,No keyword,4.0,USA,Pack
+1343,No keyword,3.25,USA,Pack
+1342,Curry / Tom yum,4.5,Malaysia,Pack
+1341,Chicken,5.0,Canada,Bowl
+1340,No keyword,2.75,Indonesia,Pack
+1339,No keyword,3.75,Thailand,Tray
+1338,No keyword,1.5,UK,Pack
+1337,Beef,4.25,USA,Pack
+1336,No keyword,3.75,USA,Pack
+1335,Spicy,4.0,USA,Pack
+1334,No keyword,3.75,USA,Pack
+1333,No keyword,3.75,USA,Pack
+1332,Chicken,3.75,USA,Pack
+1331,Curry / Tom yum,3.75,Indonesia,Pack
+1330,No keyword,5.0,Japan,Tray
+1329,Chicken,1.25,Vietnam,Cup
+1328,Spicy,3.75,Taiwan,Pack
+1327,Beef,3.0,China,Pack
+1326,No keyword,3.75,Malaysia,Pack
+1325,Spicy,3.25,Singapore,Cup
+1325,Seafood,3.25,Singapore,Cup
+1324,Beef,3.5,Thailand,Pack
+1323,Chicken,2.0,China,Pack
+1322,Spicy,4.0,South Korea,Pack
+1321,No keyword,3.75,Japan,Pack
+1320,Seafood,3.75,Thailand,Cup
+1319,No keyword,4.25,Malaysia,Pack
+1318,No keyword,4.0,Japan,Bowl
+1317,No keyword,2.5,Taiwan,Pack
+1316,No keyword,2.75,South Korea,Pack
+1315,Chicken,2.75,UK,Pack
+1314,Beef,5.0,South Korea,Pack
+1313,No keyword,3.25,Indonesia,Pack
+1312,Miso,3.75,Japan,Pack
+1311,No keyword,4.0,Indonesia,Pack
+1310,No keyword,3.0,USA,Tray
+1309,Seafood,3.75,Thailand,Cup
+1308,No keyword,5.0,South Korea,Pack
+1307,Curry / Tom yum,3.75,Japan,Cup
+1306,No keyword,2.5,Singapore,Pack
+1305,No keyword,3.75,Taiwan,Pack
+1304,Pork,4.75,Hong Kong,Pack
+1303,Chicken,1.5,Canada,Cup
+1302,Curry / Tom yum,5.0,Thailand,Pack
+1301,Seafood,3.25,Hong Kong,Pack
+1300,No keyword,5.0,South Korea,Pack
+1299,Spicy,1.0,Canada,Cup
+1299,Chicken,1.0,Canada,Cup
+1298,Beef,4.0,South Korea,Bowl
+1297,No keyword,3.25,Indonesia,Pack
+1296,No keyword,3.5,Taiwan,Pack
+1295,No keyword,3.25,Taiwan,Pack
+1294,Chicken,3.0,Thailand,Cup
+1293,No keyword,4.25,Singapore,Pack
+1292,No keyword,3.0,Colombia,Cup
+1291,Seafood,3.25,Vietnam,Cup
+1290,No keyword,4.5,South Korea,Tray
+1289,Beef,4.0,China,Pack
+1288,Seafood,3.75,Hong Kong,Bowl
+1287,Pork,5.0,Japan,Pack
+1286,Beef,3.25,UK,Pack
+1285,Seafood,3.25,Philippines,Bowl
+1284,No keyword,4.25,USA,Tray
+1283,Spicy,4.0,South Korea,Cup
+1282,No keyword,2.75,Singapore,Pack
+1281,Pork,2.25,Japan,Bowl
+1280,Curry / Tom yum,5.0,Taiwan,Pack
+1279,No keyword,3.5,UK,Pack
+1278,No keyword,3.25,South Korea,Pack
+1277,Spicy,2.0,Vietnam,Pack
+1277,Chicken,2.0,Vietnam,Pack
+1276,No keyword,4.25,Malaysia,Pack
+1275,Pork,4.5,Taiwan,Pack
+1274,No keyword,3.75,Taiwan,Pack
+1273,Chicken,3.25,UK,Pack
+1273,Curry / Tom yum,3.25,UK,Pack
+1272,Spicy,3.5,South Korea,Pack
+1272,Beef,3.5,South Korea,Pack
+1271,No keyword,5.0,Singapore,Pack
+1270,Seafood,5.0,UK,Pack
+1270,Curry / Tom yum,5.0,UK,Pack
+1269,No keyword,2.5,Hong Kong,Pack
+1268,No keyword,3.25,Taiwan,Pack
+1267,Chicken,3.75,Indonesia,Cup
+1266,Spicy,4.0,Indonesia,Cup
+1266,Chicken,4.0,Indonesia,Cup
+1265,Chicken,3.75,Indonesia,Cup
+1264,Spicy,4.25,Indonesia,Cup
+1264,Chicken,4.25,Indonesia,Cup
+1263,Curry / Tom yum,4.25,Japan,Cup
+1262,Chicken,3.75,Indonesia,Cup
+1262,Curry / Tom yum,3.75,Indonesia,Cup
+1261,No keyword,3.75,Indonesia,Cup
+1260,No keyword,5.0,Indonesia,Pack
+1259,Chicken,3.75,Indonesia,Cup
+1258,Chicken,4.5,Indonesia,Pack
+1257,No keyword,4.0,Indonesia,Cup
+1256,Chicken,4.25,Indonesia,Cup
+1256,Curry / Tom yum,4.25,Indonesia,Cup
+1255,Seafood,3.25,Thailand,Cup
+1254,Chicken,2.75,Hong Kong,Bowl
+1253,Chicken,3.75,USA,Tray
+1252,No keyword,2.25,UK,Pack
+1251,No keyword,3.5,Thailand,Pack
+1250,No keyword,3.75,South Korea,Bowl
+1249,No keyword,2.75,Colombia,Cup
+1248,Beef,4.0,Taiwan,Pack
+1247,Pork,4.0,Japan,Pack
+1246,Chicken,4.0,USA,Pack
+1245,Chicken,3.5,Hong Kong,Pack
+1244,Beef,3.75,China,Pack
+1243,Chicken,1.75,Hong Kong,Pack
+1242,Spicy,4.0,USA,Tray
+1241,No keyword,3.75,Japan,Pack
+1240,Curry / Tom yum,4.0,Malaysia,Pack
+1239,No keyword,4.0,Indonesia,Pack
+1238,No keyword,5.0,Japan,Pack
+1237,Pork,3.5,Thailand,Pack
+1237,Curry / Tom yum,3.5,Thailand,Pack
+1236,No keyword,3.25,South Korea,Cup
+1235,Pork,3.75,Hong Kong,Pack
+1235,Miso,3.75,Hong Kong,Pack
+1234,Beef,2.75,UK,Pack
+1233,No keyword,3.25,Colombia,Pack
+1232,No keyword,3.25,Indonesia,Pack
+1231,No keyword,3.75,Taiwan,Pack
+1230,No keyword,4.0,Malaysia,Pack
+1229,Pork,2.5,Japan,Pack
+1228,No keyword,3.75,Japan,Pack
+1227,Spicy,0.5,Canada,Bowl
+1227,Chicken,0.5,Canada,Bowl
+1226,Beef,3.75,China,Bowl
+1225,Chicken,3.75,USA,Tray
+1224,Seafood,4.0,South Korea,Pack
+1223,No keyword,2.5,Malaysia,Pack
+1222,No keyword,3.75,Germany,Cup
+1221,Spicy,4.5,Indonesia,Pack
+1221,Chicken,4.5,Indonesia,Pack
+1220,Pork,3.0,Japan,Cup
+1219,Spicy,3.5,Japan,Pack
+1218,Beef,3.75,China,Pack
+1217,Curry / Tom yum,3.5,Hong Kong,Cup
+1216,Chicken,1.0,UK,Pack
+1215,Chicken,4.75,Indonesia,Cup
+1214,Beef,5.0,Indonesia,Cup
+1213,Spicy,0.5,China,Tray
+1212,Curry / Tom yum,3.5,Thailand,Pack
+1211,Chicken,3.0,Hong Kong,Bowl
+1210,Spicy,4.0,Taiwan,Pack
+1209,Chicken,3.25,UK,Pack
+1208,No keyword,3.5,China,Pack
+1207,No keyword,5.0,Japan,Bowl
+1206,No keyword,1.0,Taiwan,Pack
+1205,Pork,3.5,Thailand,Pack
+1204,No keyword,3.5,Colombia,Cup
+1203,No keyword,3.5,Indonesia,Pack
+1202,Miso,3.25,Japan,Pack
+1201,Curry / Tom yum,4.25,Taiwan,Pack
+1200,Pork,3.75,Japan,Pack
+1199,Chicken,3.75,Thailand,Pack
+1199,Curry / Tom yum,3.75,Thailand,Pack
+1198,No keyword,5.0,South Korea,Pack
+1197,No keyword,4.5,Japan,Cup
+1196,Chicken,3.5,USA,Bowl
+1195,Spicy,2.5,Malaysia,Pack
+1194,No keyword,4.0,South Korea,Bowl
+1193,Curry / Tom yum,3.75,Germany,Cup
+1192,Pork,3.75,Taiwan,Pack
+1191,No keyword,4.0,Indonesia,Pack
+1190,Pork,3.75,Japan,Bowl
+1189,No keyword,5.0,Japan,Bowl
+1188,Pork,3.0,China,Cup
+1187,No keyword,3.5,South Korea,Cup
+1186,No keyword,3.75,Colombia,Pack
+1185,Chicken,3.25,UK,Pack
+1184,No keyword,3.5,Japan,Cup
+1183,No keyword,5.0,South Korea,Pack
+1182,Spicy,3.75,UK,Pack
+1181,No keyword,4.0,South Korea,Pack
+1180,Spicy,3.75,Taiwan,Pack
+1180,Chicken,3.75,Taiwan,Pack
+1179,No keyword,4.25,Japan,Pack
+1178,Spicy,5.0,USA,Cup
+1177,Chicken,4.0,Indonesia,Pack
+1176,No keyword,3.5,Japan,Pack
+1175,Chicken,4.25,Indonesia,Pack
+1174,No keyword,4.0,Japan,Pack
+1173,No keyword,3.5,Indonesia,Pack
+1172,No keyword,2.75,USA,Pack
+1171,No keyword,3.0,UK,Pack
+1170,No keyword,3.75,Japan,Cup
+1169,Beef,1.75,Canada,Cup
+1168,Curry / Tom yum,3.25,Japan,Bowl
+1167,Miso,3.75,UK,Cup
+1166,No keyword,5.0,Taiwan,Bowl
+1165,Seafood,3.75,USA,Tray
+1164,Chicken,2.0,Canada,Bowl
+1163,Spicy,3.25,China,Pack
+1163,Beef,3.25,China,Pack
+1162,No keyword,4.75,Japan,Pack
+1161,No keyword,3.75,Indonesia,Pack
+1160,No keyword,3.75,South Korea,Pack
+1159,No keyword,5.0,Japan,Tray
+1158,Seafood,4.0,Hong Kong,Bowl
+1157,Beef,4.25,UK,Cup
+1156,No keyword,3.75,Vietnam,Pack
+1155,No keyword,5.0,USA,Other
+1154,Seafood,3.5,China,Pack
+1153,Spicy,4.0,Taiwan,Pack
+1152,No keyword,4.0,Japan,Pack
+1151,No keyword,3.75,Nepal,Pack
+1150,Chicken,3.5,Nepal,Pack
+1149,Chicken,3.5,Nepal,Pack
+1148,No keyword,3.5,Nepal,Pack
+1147,Chicken,3.5,Nepal,Pack
+1146,Chicken,3.5,Nepal,Pack
+1146,Curry / Tom yum,3.5,Nepal,Pack
+1145,Chicken,3.75,Nepal,Pack
+1144,Curry / Tom yum,3.5,Nepal,Pack
+1143,No keyword,4.25,Nepal,Pack
+1142,Chicken,4.0,Nepal,Pack
+1141,No keyword,3.25,Nepal,Pack
+1140,No keyword,5.0,Nepal,Pack
+1139,Chicken,3.75,Nepal,Pack
+1138,No keyword,4.75,Japan,Pack
+1137,No keyword,3.75,Singapore,Pack
+1136,No keyword,5.0,Japan,Pack
+1135,Beef,4.25,Indonesia,Pack
+1134,No keyword,4.0,South Korea,Pack
+1133,No keyword,3.75,Hong Kong,Pack
+1132,Spicy,1.5,UK,Cup
+1132,Curry / Tom yum,1.5,UK,Cup
+1131,Chicken,3.75,Taiwan,Pack
+1130,Seafood,3.5,USA,Cup
+1129,No keyword,3.5,Japan,Pack
+1128,No keyword,3.25,Philippines,Pack
+1127,Chicken,2.75,Canada,Cup
+1126,No keyword,4.0,Indonesia,Pack
+1125,No keyword,5.0,USA,Pack
+1124,No keyword,4.25,South Korea,Bowl
+1123,No keyword,4.25,Japan,Pack
+1122,Pork,4.25,Japan,Pack
+1121,No keyword,3.75,China,Pack
+1120,Spicy,4.75,Indonesia,Pack
+1119,Curry / Tom yum,3.75,UK,Pack
+1118,Spicy,2.75,Canada,Bowl
+1117,Spicy,4.25,USA,Tray
+1116,Chicken,5.0,Japan,Pack
+1115,Beef,3.75,USA,Tray
+1114,No keyword,4.0,Indonesia,Pack
+1113,No keyword,3.5,South Korea,Cup
+1112,No keyword,3.75,Thailand,Pack
+1111,Beef,3.25,China,Pack
+1110,No keyword,4.5,South Korea,Pack
+1109,No keyword,4.25,Indonesia,Other
+1108,Spicy,3.5,China,Cup
+1108,Beef,3.5,China,Cup
+1107,Spicy,3.5,Hong Kong,Bowl
+1106,Pork,4.5,Japan,Bowl
+1105,Spicy,5.0,South Korea,Tray
+1104,Chicken,3.5,Canada,Pack
+1103,No keyword,5.0,Japan,Tray
+1102,No keyword,3.0,UK,Pack
+1101,Spicy,4.25,Indonesia,Cup
+1101,Chicken,4.25,Indonesia,Cup
+1100,Chicken,3.75,Estonia,Pack
+1099,Beef,3.25,Estonia,Pack
+1098,Chicken,3.75,Indonesia,Pack
+1097,No keyword,3.75,Taiwan,Pack
+1096,Spicy,3.5,Taiwan,Pack
+1095,No keyword,3.25,Taiwan,Pack
+1094,No keyword,4.25,Taiwan,Pack
+1093,No keyword,4.5,Taiwan,Pack
+1092,No keyword,5.0,Taiwan,Pack
+1091,No keyword,4.0,Taiwan,Pack
+1090,Spicy,3.25,Taiwan,Pack
+1089,No keyword,4.25,Taiwan,Pack
+1088,No keyword,3.75,Taiwan,Pack
+1087,Curry / Tom yum,5.0,Malaysia,Pack
+1086,Curry / Tom yum,3.0,UK,Pack
+1085,Seafood,3.5,Vietnam,Pack
+1084,Chicken,1.5,Canada,Cup
+1083,No keyword,4.75,Japan,Cup
+1082,No keyword,4.5,Indonesia,Pack
+1081,No keyword,3.25,Taiwan,Pack
+1080,No keyword,3.5,Taiwan,Pack
+1079,No keyword,5.0,Taiwan,Pack
+1078,Spicy,3.75,Taiwan,Pack
+1077,No keyword,5.0,Taiwan,Pack
+1076,No keyword,3.75,Taiwan,Pack
+1075,No keyword,5.0,Taiwan,Pack
+1074,No keyword,4.25,Taiwan,Pack
+1073,No keyword,3.75,Taiwan,Pack
+1072,Spicy,4.0,Taiwan,Pack
+1071,No keyword,4.0,Japan,Pack
+1070,Seafood,4.0,South Korea,Pack
+1070,Pork,4.0,South Korea,Pack
+1069,Miso,5.0,Japan,Bowl
+1068,No keyword,3.75,Singapore,Pack
+1067,No keyword,3.75,Japan,Cup
+1066,No keyword,3.5,USA,Pack
+1065,No keyword,4.25,USA,Pack
+1064,No keyword,4.0,USA,Pack
+1063,No keyword,3.75,USA,Pack
+1062,No keyword,3.75,USA,Pack
+1061,No keyword,4.0,USA,Pack
+1060,No keyword,3.75,USA,Pack
+1059,Curry / Tom yum,3.25,Malaysia,Pack
+1058,No keyword,4.0,Taiwan,Pack
+1057,Spicy,3.5,Taiwan,Pack
+1056,No keyword,5.0,Taiwan,Pack
+1055,No keyword,5.0,Taiwan,Pack
+1054,No keyword,3.75,Taiwan,Pack
+1053,No keyword,4.0,Taiwan,Pack
+1052,Spicy,4.25,Taiwan,Pack
+1051,No keyword,3.75,Japan,Pack
+1050,Pork,3.0,Hong Kong,Pack
+1049,Beef,2.0,Canada,Bowl
+1048,No keyword,3.5,South Korea,Cup
+1047,No keyword,4.0,Japan,Tray
+1046,No keyword,4.0,USA,Pack
+1045,Chicken,3.5,USA,Tray
+1044,Spicy,3.25,China,Bowl
+1043,Chicken,3.0,China,Pack
+1042,Pork,5.0,China,Pack
+1041,No keyword,4.0,UK,Pack
+1040,No keyword,1.0,Canada,Pack
+1039,Spicy,4.25,USA,Bowl
+1039,Seafood,4.25,USA,Bowl
+1038,No keyword,4.25,Japan,Pack
+1037,No keyword,4.0,South Korea,Pack
+1036,Spicy,3.5,China,Bowl
+1036,Seafood,3.5,China,Bowl
+1035,Spicy,3.5,Taiwan,Bowl
+1034,Spicy,2.25,Canada,Cup
+1034,Chicken,2.25,Canada,Cup
+1033,Chicken,3.75,Japan,Cup
+1032,No keyword,4.0,Thailand,Pack
+1031,No keyword,4.0,South Korea,Pack
+1030,No keyword,3.75,South Korea,Pack
+1029,No keyword,5.0,South Korea,Pack
+1028,Spicy,4.0,South Korea,Pack
+1028,Chicken,4.0,South Korea,Pack
+1027,Beef,4.0,South Korea,Bowl
+1026,No keyword,3.75,South Korea,Pack
+1025,Spicy,3.75,South Korea,Pack
+1024,No keyword,3.5,South Korea,Pack
+1023,No keyword,4.5,South Korea,Pack
+1022,No keyword,5.0,South Korea,Pack
+1021,Beef,4.25,South Korea,Pack
+1020,No keyword,4.75,South Korea,Bowl
+1019,Spicy,4.0,South Korea,Pack
+1018,No keyword,4.25,South Korea,Pack
+1017,No keyword,3.75,South Korea,Pack
+1016,Chicken,3.5,USA,Cup
+1015,No keyword,2.75,USA,Pack
+1014,No keyword,4.25,Japan,Bowl
+1013,Pork,3.5,Vietnam,Pack
+1012,Chicken,3.5,Netherlands,Pack
+1011,Spicy,4.0,USA,Bowl
+1011,Chicken,4.0,USA,Bowl
+1010,Spicy,3.75,China,Bowl
+1010,Beef,3.75,China,Bowl
+1009,No keyword,2.0,Canada,Cup
+1008,No keyword,3.5,South Korea,Bowl
+1007,No keyword,4.5,Hong Kong,Bowl
+1006,No keyword,4.0,Poland,Pack
+1005,Chicken,2.75,China,Bowl
+1004,Pork,3.0,Thailand,Pack
+1003,Spicy,4.5,USA,Tray
+1003,Beef,4.5,USA,Tray
+1002,Spicy,2.0,Canada,Bowl
+1002,Chicken,2.0,Canada,Bowl
+1001,Beef,3.5,South Korea,Pack
+1000,Beef,4.25,USA,Tray
+999,No keyword,1.5,UK,Cup
+998,Spicy,4.5,South Korea,Cup
+998,Beef,4.5,South Korea,Cup
+997,Miso,4.25,Japan,Pack
+996,Chicken,4.0,USA,Bowl
+995,Beef,3.0,UK,Pack
+994,Seafood,3.25,Thailand,Pack
+994,Curry / Tom yum,3.25,Thailand,Pack
+993,No keyword,3.5,Netherlands,Pack
+992,No keyword,5.0,Singapore,Pack
+991,Curry / Tom yum,5.0,Singapore,Pack
+990,Spicy,2.75,USA,Tray
+989,No keyword,4.0,South Korea,Pack
+988,No keyword,3.25,Poland,Pack
+987,No keyword,2.75,Australia,Pack
+986,Spicy,4.0,South Korea,Pack
+985,Spicy,1.0,UK,Cup
+985,Curry / Tom yum,1.0,UK,Cup
+984,No keyword,5.0,USA,Tray
+983,Spicy,3.75,USA,Tray
+982,Miso,5.0,USA,Tray
+981,No keyword,4.0,USA,Pack
+980,No keyword,4.0,USA,Tray
+979,No keyword,4.0,USA,Tray
+978,Pork,5.0,USA,Tray
+977,No keyword,4.5,USA,Pack
+976,No keyword,4.0,Japan,Bowl
+975,No keyword,4.5,South Korea,Bowl
+974,Beef,2.25,UK,Cup
+973,Spicy,4.0,USA,Pack
+973,Chicken,4.0,USA,Pack
+972,No keyword,3.0,China,Pack
+971,Chicken,4.25,USA,Bowl
+970,Spicy,2.0,USA,Tray
+969,No keyword,4.0,USA,Bowl
+968,No keyword,3.0,USA,Tray
+967,Spicy,4.5,USA,Bowl
+966,No keyword,4.0,USA,Pack
+965,No keyword,3.75,USA,Tray
+964,No keyword,5.0,Japan,Bowl
+963,No keyword,3.25,UK,Cup
+962,Spicy,4.25,USA,Bowl
+962,Seafood,4.25,USA,Bowl
+961,No keyword,2.75,Australia,Pack
+960,Spicy,3.25,USA,Bowl
+959,No keyword,3.25,Japan,Pack
+958,No keyword,4.25,Japan,Bowl
+957,No keyword,4.25,Japan,Pack
+956,No keyword,5.0,Japan,Pack
+955,Miso,4.0,Japan,Bowl
+954,No keyword,3.25,Japan,Pack
+953,No keyword,4.75,Japan,Pack
+952,Spicy,3.5,UK,Cup
+951,No keyword,4.0,Poland,Pack
+950,No keyword,3.75,South Korea,Cup
+949,Chicken,3.5,UK,Pack
+948,Spicy,3.5,Australia,Pack
+947,No keyword,4.0,USA,Tray
+946,Chicken,1.75,USA,Cup
+945,No keyword,2.75,UK,Cup
+944,No keyword,3.0,Thailand,Pack
+943,No keyword,3.25,Poland,Pack
+942,No keyword,3.25,China,Pack
+941,Chicken,3.75,UK,Pack
+940,No keyword,3.5,Thailand,Pack
+939,No keyword,3.75,UK,Cup
+938,No keyword,3.75,USA,Tray
+937,Seafood,3.75,Thailand,Pack
+937,Curry / Tom yum,3.75,Thailand,Pack
+936,Pork,5.0,USA,Pack
+935,Beef,3.5,USA,Cup
+934,Spicy,5.0,USA,Pack
+933,Spicy,4.5,South Korea,Cup
+933,Chicken,4.5,South Korea,Cup
+932,No keyword,5.0,South Korea,Pack
+931,No keyword,3.75,China,Tray
+930,Beef,3.5,USA,Cup
+929,Pork,3.75,Vietnam,Pack
+928,Spicy,4.0,China,Tray
+928,Pork,4.0,China,Tray
+927,Spicy,4.75,South Korea,Bowl
+927,Chicken,4.75,South Korea,Bowl
+926,No keyword,2.75,Malaysia,Pack
+925,No keyword,3.75,South Korea,Pack
+924,Chicken,3.75,USA,Pack
+923,Spicy,3.5,Malaysia,Pack
+922,No keyword,1.25,Thailand,Bowl
+921,No keyword,3.5,South Korea,Bowl
+920,Spicy,3.0,USA,Pack
+919,Beef,3.5,USA,Pack
+918,No keyword,4.5,South Korea,Cup
+917,Chicken,3.25,Vietnam,Pack
+916,Seafood,4.25,Japan,Bowl
+915,Beef,3.5,Thailand,Pack
+914,Miso,4.0,Japan,Pack
+913,Spicy,4.25,South Korea,Cup
+913,Seafood,4.25,South Korea,Cup
+912,Seafood,3.75,USA,Cup
+911,Seafood,3.75,USA,Pack
+910,No keyword,4.25,South Korea,Bowl
+909,No keyword,4.25,Indonesia,Pack
+908,No keyword,3.5,USA,Cup
+907,Spicy,4.0,South Korea,Cup
+907,Seafood,4.0,South Korea,Cup
+906,Curry / Tom yum,5.0,Malaysia,Pack
+905,No keyword,3.25,USA,Cup
+904,No keyword,4.75,Japan,Tray
+903,Seafood,3.5,South Korea,Tray
+902,Beef,3.25,Thailand,Bowl
+901,No keyword,3.5,Indonesia,Pack
+900,Chicken,3.5,USA,Cup
+899,No keyword,4.25,Fiji,Pack
+898,No keyword,1.5,China,Cup
+897,No keyword,4.0,Fiji,Pack
+896,No keyword,3.5,Vietnam,Pack
+895,No keyword,5.0,Indonesia,Pack
+894,Spicy,3.0,South Korea,Tray
+893,Seafood,3.25,South Korea,Bowl
+892,Spicy,4.5,Indonesia,Pack
+891,No keyword,2.75,Vietnam,Pack
+890,No keyword,3.5,Vietnam,Pack
+889,No keyword,4.0,USA,Pack
+888,Chicken,4.25,USA,Pack
+887,No keyword,4.0,USA,Pack
+886,Pork,4.75,USA,Pack
+885,Miso,5.0,USA,Pack
+884,Miso,4.0,USA,Pack
+883,Seafood,4.5,USA,Pack
+882,No keyword,5.0,Indonesia,Pack
+881,Spicy,3.25,South Korea,Tray
+880,Seafood,2.75,China,Cup
+879,No keyword,5.0,South Korea,Bowl
+878,Spicy,3.75,USA,Pack
+877,No keyword,4.25,USA,Bowl
+876,No keyword,3.25,Indonesia,Pack
+875,Chicken,2.5,Thailand,Bowl
+874,No keyword,3.5,Japan,Bowl
+873,Chicken,3.5,Vietnam,Pack
+872,No keyword,5.0,USA,Bowl
+871,Spicy,4.0,China,Pack
+871,Seafood,4.0,China,Pack
+870,No keyword,3.75,Indonesia,Pack
+869,Chicken,3.25,Vietnam,Pack
+868,No keyword,3.75,South Korea,Bowl
+867,No keyword,4.0,Indonesia,Pack
+866,No keyword,4.0,China,Pack
+865,No keyword,3.0,Thailand,Cup
+864,No keyword,3.5,Taiwan,Pack
+863,No keyword,5.0,Indonesia,Pack
+862,Chicken,4.25,USA,Pack
+861,No keyword,3.25,Vietnam,Pack
+860,Seafood,2.75,China,Pack
+859,Chicken,3.75,USA,Cup
+858,No keyword,4.5,Indonesia,Pack
+857,Seafood,4.25,South Korea,Bowl
+856,No keyword,4.75,Thailand,Bowl
+855,Spicy,4.25,Vietnam,Bowl
+855,Seafood,4.25,Vietnam,Bowl
+854,Spicy,3.5,China,Bowl
+853,Spicy,4.5,South Korea,Bowl
+852,No keyword,4.0,Indonesia,Pack
+851,Pork,3.5,China,Bowl
+850,Chicken,4.0,USA,Pack
+849,Chicken,3.5,USA,Pack
+848,Spicy,3.5,China,Cup
+848,Pork,3.5,China,Cup
+847,No keyword,3.25,Japan,Bowl
+846,No keyword,3.75,Vietnam,Pack
+845,No keyword,4.25,South Korea,Pack
+844,No keyword,4.0,Malaysia,Pack
+843,Beef,3.5,USA,Pack
+842,Beef,3.75,China,Bowl
+841,No keyword,4.0,South Korea,Pack
+840,No keyword,3.75,China,Tray
+839,No keyword,2.0,South Korea,Cup
+838,No keyword,4.0,Indonesia,Pack
+837,Chicken,4.5,USA,Pack
+836,No keyword,3.5,Vietnam,Pack
+835,Seafood,2.5,Canada,Pack
+834,No keyword,3.75,Indonesia,Pack
+833,No keyword,3.5,Thailand,Pack
+832,No keyword,3.75,China,Pack
+831,Chicken,3.25,Vietnam,Pack
+830,No keyword,4.5,Japan,Cup
+829,No keyword,4.75,South Korea,Bowl
+828,No keyword,3.5,South Korea,Pack
+827,No keyword,4.75,South Korea,Pack
+826,No keyword,5.0,South Korea,Pack
+825,No keyword,3.25,Japan,Cup
+824,No keyword,5.0,South Korea,Pack
+823,Spicy,5.0,South Korea,Pack
+823,Chicken,5.0,South Korea,Pack
+822,No keyword,3.5,South Korea,Bowl
+821,Beef,5.0,China,Pack
+820,Seafood,3.75,Thailand,Bowl
+820,Curry / Tom yum,3.75,Thailand,Bowl
+819,No keyword,4.0,Japan,Pack
+818,No keyword,4.0,Indonesia,Pack
+817,Seafood,3.75,Taiwan,Bowl
+816,No keyword,3.75,Vietnam,Pack
+815,Chicken,3.25,China,Cup
+814,Beef,3.5,Indonesia,Pack
+813,Spicy,2.0,Canada,Pack
+813,Chicken,2.0,Canada,Pack
+812,Spicy,3.75,China,Pack
+812,Beef,3.75,China,Pack
+811,No keyword,1.75,Canada,Pack
+810,Spicy,4.25,Indonesia,Pack
+810,Chicken,4.25,Indonesia,Pack
+809,No keyword,4.0,South Korea,Pack
+808,Curry / Tom yum,3.5,Thailand,Bowl
+807,No keyword,4.0,Indonesia,Pack
+806,Spicy,3.5,South Korea,Bowl
+805,No keyword,1.25,Japan,Bowl
+804,Chicken,1.75,Thailand,Cup
+803,Beef,4.0,China,Bowl
+802,No keyword,4.5,Indonesia,Pack
+801,Spicy,3.75,Vietnam,Pack
+801,Seafood,3.75,Vietnam,Pack
+800,Chicken,3.0,Canada,Pack
+799,Chicken,4.25,USA,Bowl
+798,Pork,3.0,China,Cup
+797,No keyword,3.75,Dubai,Pack
+796,No keyword,3.0,Vietnam,Pack
+795,No keyword,2.75,China,Tray
+794,No keyword,4.75,Indonesia,Pack
+793,Spicy,1.75,Canada,Pack
+793,Beef,1.75,Canada,Pack
+792,Spicy,4.5,USA,Bowl
+792,Chicken,4.5,USA,Bowl
+791,Pork,1.0,Japan,Bowl
+790,No keyword,1.5,Thailand,Pack
+789,No keyword,4.0,Indonesia,Pack
+788,Beef,4.75,Taiwan,Pack
+787,No keyword,5.0,South Korea,Pack
+786,Beef,3.0,Canada,Pack
+785,No keyword,3.5,Indonesia,Pack
+784,No keyword,3.25,China,Tray
+783,Chicken,3.0,USA,Cup
+782,Seafood,3.25,USA,Bowl
+781,Beef,3.0,Vietnam,Pack
+780,No keyword,3.5,South Korea,Pack
+779,No keyword,3.75,Indonesia,Pack
+778,Curry / Tom yum,2.5,Malaysia,Cup
+777,No keyword,2.75,Canada,Pack
+776,No keyword,3.75,Indonesia,Pack
+775,Seafood,3.0,China,Bowl
+774,No keyword,2.25,Indonesia,Pack
+773,Pork,3.5,Thailand,Bowl
+772,Spicy,3.5,USA,Pack
+772,Beef,3.5,USA,Pack
+771,No keyword,4.0,Indonesia,Pack
+770,Chicken,3.5,Hong Kong,Pack
+769,Seafood,3.25,USA,Cup
+768,No keyword,0.25,Thailand,Bowl
+767,No keyword,1.75,Thailand,Bowl
+766,Beef,3.75,Thailand,Bowl
+765,No keyword,4.5,Indonesia,Pack
+764,Seafood,3.5,South Korea,Bowl
+763,No keyword,3.25,India,Pack
+762,Spicy,1.5,Taiwan,Pack
+761,No keyword,3.5,USA,Pack
+760,Chicken,3.25,USA,Cup
+759,No keyword,3.75,USA,Bowl
+758,Pork,3.25,China,Bowl
+757,No keyword,4.25,Indonesia,Pack
+756,No keyword,3.75,Japan,Bowl
+755,No keyword,4.25,South Korea,Bowl
+754,No keyword,3.75,USA,Pack
+753,No keyword,4.25,South Korea,Pack
+752,No keyword,3.5,USA,Bowl
+751,No keyword,5.0,South Korea,Cup
+750,Spicy,3.75,USA,Bowl
+749,No keyword,5.0,USA,Pack
+748,No keyword,3.75,USA,Bowl
+747,Chicken,3.5,USA,Pack
+746,Chicken,1.25,China,Bowl
+745,No keyword,5.0,South Korea,Pack
+744,Beef,3.25,Philippines,Pack
+743,Curry / Tom yum,3.75,Malaysia,Cup
+742,Chicken,3.25,Dubai,Pack
+741,No keyword,2.75,Taiwan,Pack
+740,No keyword,5.0,Indonesia,Pack
+739,Spicy,3.5,China,Bowl
+739,Beef,3.5,China,Bowl
+738,No keyword,3.75,Japan,Bowl
+737,Seafood,2.5,Vietnam,Pack
+737,Chicken,2.5,Vietnam,Pack
+736,Spicy,3.25,USA,Tray
+735,Seafood,2.75,South Korea,Bowl
+734,No keyword,5.0,Indonesia,Pack
+733,No keyword,4.5,Indonesia,Pack
+732,Chicken,4.25,Indonesia,Pack
+731,No keyword,3.25,Indonesia,Pack
+730,No keyword,5.0,Indonesia,Pack
+729,Beef,5.0,Indonesia,Pack
+728,No keyword,5.0,Indonesia,Pack
+727,No keyword,4.0,Indonesia,Pack
+726,No keyword,4.0,Indonesia,Pack
+725,No keyword,5.0,Indonesia,Cup
+724,No keyword,3.5,Indonesia,Pack
+723,Chicken,5.0,Indonesia,Pack
+722,Seafood,3.5,Japan,Bowl
+721,Beef,4.0,USA,Bowl
+720,Chicken,3.75,Dubai,Pack
+720,Curry / Tom yum,3.75,Dubai,Pack
+719,Beef,3.25,USA,Pack
+718,No keyword,3.75,South Korea,Pack
+717,Spicy,3.25,USA,Bowl
+717,Chicken,3.25,USA,Bowl
+716,Seafood,3.75,Vietnam,Bowl
+715,No keyword,5.0,Indonesia,Pack
+714,Spicy,3.75,South Korea,Pack
+713,Chicken,4.0,USA,Pack
+712,No keyword,3.25,Hong Kong,Bowl
+711,Beef,4.25,South Korea,Pack
+710,No keyword,2.75,Vietnam,Bowl
+709,Spicy,3.25,USA,Tray
+709,Chicken,3.25,USA,Tray
+708,Pork,2.75,Taiwan,Pack
+707,Spicy,3.25,Thailand,Bowl
+707,Beef,3.25,Thailand,Bowl
+706,No keyword,4.25,Taiwan,Bowl
+705,Beef,3.5,China,Cup
+704,Chicken,4.0,USA,Tray
+703,Beef,3.5,USA,Pack
+702,Pork,4.5,Japan,Pack
+701,Spicy,4.0,USA,Cup
+701,Seafood,4.0,USA,Cup
+700,No keyword,5.0,Japan,Pack
+699,Seafood,3.5,USA,Cup
+698,Chicken,4.0,USA,Tray
+697,Chicken,3.25,USA,Pack
+696,Spicy,3.5,USA,Cup
+696,Chicken,3.5,USA,Cup
+695,Curry / Tom yum,4.5,Japan,Bowl
+694,Chicken,3.5,Vietnam,Pack
+693,No keyword,2.25,China,Tray
+692,No keyword,3.75,South Korea,Pack
+691,No keyword,2.0,Malaysia,Cup
+690,No keyword,3.75,USA,Tray
+689,Spicy,2.5,Thailand,Bowl
+689,Seafood,2.5,Thailand,Bowl
+689,Curry / Tom yum,2.5,Thailand,Bowl
+688,Spicy,3.75,South Korea,Pack
+687,Seafood,3.75,Hong Kong,Cup
+686,No keyword,4.5,Indonesia,Pack
+685,No keyword,2.75,Indonesia,Pack
+684,Seafood,3.75,China,Pack
+683,No keyword,4.75,South Korea,Pack
+682,No keyword,4.25,Indonesia,Cup
+681,No keyword,3.75,South Korea,Pack
+680,Seafood,2.75,Vietnam,Pack
+679,Chicken,3.25,Malaysia,Cup
+678,No keyword,4.0,South Korea,Bowl
+677,Seafood,4.5,China,Pack
+676,Spicy,4.75,Indonesia,Pack
+676,Seafood,4.75,Indonesia,Pack
+675,No keyword,4.75,South Korea,Pack
+674,No keyword,5.0,South Korea,Pack
+673,No keyword,3.25,South Korea,Pack
+672,Chicken,3.0,UK,Pack
+671,Spicy,3.0,UK,Pack
+670,Chicken,3.5,Vietnam,Bowl
+669,No keyword,4.0,Japan,Bowl
+668,No keyword,2.0,Vietnam,Bowl
+667,Spicy,3.0,USA,Bowl
+666,Chicken,1.5,Taiwan,Pack
+665,No keyword,3.25,Thailand,Pack
+664,Curry / Tom yum,2.75,USA,Pack
+663,No keyword,4.0,South Korea,Pack
+662,No keyword,4.25,Japan,Bowl
+661,No keyword,4.25,Japan,Bowl
+660,Beef,3.75,Philippines,Pack
+659,Spicy,3.0,USA,Bowl
+659,Seafood,3.0,USA,Bowl
+658,No keyword,3.5,South Korea,Cup
+657,No keyword,3.75,China,Pack
+656,Spicy,3.75,USA,Bowl
+655,No keyword,3.0,Indonesia,Pack
+654,Spicy,3.25,Thailand,Bowl
+654,Chicken,3.25,Thailand,Bowl
+654,Curry / Tom yum,3.25,Thailand,Bowl
+653,Pork,4.0,China,Pack
+652,No keyword,5.0,Japan,Pack
+651,No keyword,4.0,Indonesia,Pack
+650,Chicken,4.0,China,Pack
+649,Chicken,3.75,UK,Cup
+648,Seafood,3.75,South Korea,Pack
+647,Seafood,3.5,Thailand,Bowl
+647,Curry / Tom yum,3.5,Thailand,Bowl
+646,No keyword,4.25,Japan,Bowl
+645,Chicken,3.75,South Korea,Cup
+644,No keyword,3.75,South Korea,Bowl
+643,Miso,3.25,Taiwan,Pack
+642,Spicy,2.75,Thailand,Cup
+642,Beef,2.75,Thailand,Cup
+641,Seafood,3.0,Vietnam,Pack
+640,Spicy,4.25,China,Pack
+640,Beef,4.25,China,Pack
+639,No keyword,5.0,Japan,Bowl
+638,No keyword,3.0,Thailand,Pack
+637,No keyword,2.5,Singapore,Cup
+636,Pork,4.75,Japan,Pack
+635,No keyword,1.1,South Korea,Pack
+634,Spicy,0.5,China,Bowl
+633,Seafood,3.5,South Korea,Pack
+632,Miso,2.75,South Korea,Pack
+631,No keyword,1.25,Thailand,Bowl
+630,Pork,1.25,Taiwan,Bowl
+629,Beef,4.25,China,Pack
+628,Beef,3.5,Philippines,Bowl
+627,No keyword,3.75,Vietnam,Pack
+626,Spicy,3.5,South Korea,Bowl
+625,No keyword,4.0,UK,Cup
+624,Pork,3.75,China,Pack
+623,No keyword,3.25,Taiwan,Pack
+622,No keyword,4.75,Japan,Bowl
+621,Spicy,3.5,South Korea,Bowl
+620,Pork,1.25,Vietnam,Pack
+619,No keyword,4.75,Japan,Bowl
+618,No keyword,2.75,South Korea,Pack
+617,Chicken,3.75,Japan,Pack
+616,Curry / Tom yum,2.0,India,Pack
+615,No keyword,4.5,Japan,Pack
+614,No keyword,2.5,Hong Kong,Pack
+613,Pork,3.0,Vietnam,Bowl
+612,Spicy,1.75,USA,Tray
+612,Chicken,1.75,USA,Tray
+611,No keyword,2.0,UK,Pack
+610,Chicken,3.25,Taiwan,Pack
+609,Spicy,3.75,Taiwan,Pack
+609,Beef,3.75,Taiwan,Pack
+608,Spicy,5.0,Singapore,Pack
+607,Beef,1.5,UK,Cup
+606,No keyword,4.0,South Korea,Pack
+605,No keyword,3.5,Thailand,Cup
+604,Chicken,2.0,UK,Pack
+603,Spicy,3.75,Taiwan,Pack
+602,Seafood,3.5,South Korea,Cup
+601,No keyword,4.0,Taiwan,Pack
+600,Beef,3.25,USA,Pack
+599,Spicy,4.0,Philippines,Pack
+598,No keyword,3.25,Thailand,Cup
+597,No keyword,3.5,UK,Pack
+596,Spicy,1.5,USA,Pack
+595,No keyword,3.75,USA,Pack
+594,Seafood,3.5,South Korea,Bowl
+593,No keyword,4.0,South Korea,Pack
+592,Curry / Tom yum,3.25,UK,Pack
+591,No keyword,2.5,UK,Bowl
+590,No keyword,3.5,Thailand,Bowl
+589,No keyword,4.25,Vietnam,Bowl
+588,Pork,2.75,Vietnam,Pack
+587,No keyword,2.1,Taiwan,Pack
+586,No keyword,3.25,Taiwan,Pack
+585,No keyword,1.5,Taiwan,Bowl
+584,Chicken,0.0,China,Cup
+583,No keyword,2.25,Vietnam,Pack
+582,Miso,2.5,USA,Pack
+581,No keyword,2.75,USA,Pack
+580,Spicy,0.0,China,Pack
+579,No keyword,1.75,China,Pack
+578,No keyword,4.75,South Korea,Pack
+577,No keyword,3.0,UK,Cup
+576,No keyword,3.75,Japan,Bowl
+575,Beef,3.5,UK,Pack
+574,No keyword,3.75,India,Pack
+573,Chicken,2.0,Vietnam,Bowl
+572,No keyword,3.0,USA,Tray
+571,No keyword,3.25,Japan,Pack
+570,No keyword,2.5,South Korea,Cup
+569,Pork,3.0,Vietnam,Bowl
+568,No keyword,4.0,South Korea,Cup
+567,No keyword,3.5,Japan,Bowl
+566,No keyword,5.0,South Korea,Bowl
+565,Curry / Tom yum,4.0,UK,Bowl
+564,Spicy,3.75,Taiwan,Cup
+563,No keyword,3.25,Thailand,Pack
+562,No keyword,4.25,UK,Pack
+561,No keyword,3.25,South Korea,Pack
+560,No keyword,4.0,Japan,Bowl
+559,Seafood,3.0,Thailand,Cup
+559,Curry / Tom yum,3.0,Thailand,Cup
+558,No keyword,1.5,China,Bowl
+557,Chicken,3.75,UK,Pack
+556,No keyword,4.75,Indonesia,Pack
+555,No keyword,2.75,UK,Pack
+554,Seafood,3.5,Thailand,Pack
+554,Curry / Tom yum,3.5,Thailand,Pack
+553,No keyword,2.75,South Korea,Cup
+552,No keyword,3.0,Indonesia,Pack
+551,Chicken,3.25,UK,Pack
+550,No keyword,4.25,Japan,Pack
+549,No keyword,4.0,Indonesia,Pack
+548,Curry / Tom yum,3.75,UK,Cup
+547,Spicy,5.0,Philippines,Pack
+546,No keyword,3.5,Thailand,Pack
+545,Spicy,3.5,China,Pack
+545,Beef,3.5,China,Pack
+544,Chicken,3.5,Netherlands,Pack
+543,Curry / Tom yum,4.75,Japan,Bowl
+542,Chicken,3.0,Indonesia,Pack
+541,Chicken,3.5,Thailand,Pack
+540,Chicken,3.25,USA,Pack
+539,Chicken,3.0,Japan,Pack
+538,Seafood,0.5,Philippines,Pack
+537,No keyword,2.0,Thailand,Pack
+536,No keyword,4.25,South Korea,Pack
+535,Chicken,0.9,Thailand,Pack
+534,No keyword,3.1,Thailand,Pack
+533,No keyword,4.75,South Korea,Pack
+532,Spicy,4.25,Hong Kong,Pack
+531,Beef,3.25,Thailand,Pack
+530,Seafood,3.5,Thailand,Bowl
+530,Curry / Tom yum,3.5,Thailand,Bowl
+529,Spicy,2.0,USA,Pack
+529,Chicken,2.0,USA,Pack
+528,No keyword,3.75,Netherlands,Pack
+527,No keyword,2.75,Thailand,Bowl
+526,No keyword,1.5,USA,Pack
+525,Spicy,3.75,China,Pack
+525,Beef,3.75,China,Pack
+524,Spicy,3.75,Hong Kong,Cup
+524,Seafood,3.75,Hong Kong,Cup
+523,Spicy,4.5,China,Bowl
+523,Seafood,4.5,China,Bowl
+522,Spicy,4.25,South Korea,Pack
+522,Beef,4.25,South Korea,Pack
+521,No keyword,4.25,Japan,Bowl
+520,No keyword,0.25,Taiwan,Bowl
+519,No keyword,2.0,Singapore,Cup
+518,Chicken,4.5,China,Bowl
+517,No keyword,4.25,USA,Pack
+516,Spicy,3.5,South Korea,Bowl
+516,Seafood,3.5,South Korea,Bowl
+515,Beef,2.5,USA,Cup
+514,Spicy,3.0,Japan,Bowl
+513,No keyword,4.0,China,Bowl
+512,No keyword,3.75,South Korea,Bowl
+511,Miso,2.75,Japan,Bowl
+510,Spicy,3.75,Singapore,Cup
+509,Seafood,4.0,Taiwan,Bowl
+508,Beef,3.75,South Korea,Cup
+507,Seafood,3.75,China,Bowl
+506,Beef,2.5,South Korea,Cup
+505,Spicy,3.5,China,Pack
+505,Beef,3.5,China,Pack
+504,No keyword,3.0,Pakistan,Pack
+503,Miso,1.0,Thailand,Pack
+502,Beef,2.0,Thailand,Bowl
+501,No keyword,3.25,South Korea,Pack
+500,No keyword,2.5,USA,Pack
+499,Beef,4.75,China,Bowl
+498,No keyword,0.0,Taiwan,Pack
+497,Seafood,4.0,Japan,Pack
+496,Seafood,2.75,USA,Tray
+495,No keyword,3.25,South Korea,Pack
+494,Seafood,3.5,Singapore,Cup
+493,Spicy,3.0,South Korea,Pack
+492,Beef,2.75,Vietnam,Bowl
+491,Beef,3.75,China,Pack
+490,No keyword,5.0,South Korea,Bowl
+489,Pork,3.25,China,Pack
+488,No keyword,3.5,Hong Kong,Bowl
+487,Chicken,2.75,Hong Kong,Bowl
+486,No keyword,3.0,China,Pack
+485,Spicy,3.0,South Korea,Cup
+484,Curry / Tom yum,4.25,South Korea,Cup
+483,No keyword,4.5,Japan,Bowl
+482,No keyword,4.5,Japan,Bowl
+481,No keyword,3.75,USA,Bowl
+480,No keyword,3.25,USA,Bowl
+479,No keyword,3.75,South Korea,Pack
+478,Seafood,1.75,Taiwan,Pack
+477,Beef,3.0,South Korea,Pack
+476,No keyword,1.75,USA,Bowl
+475,No keyword,3.25,USA,Pack
+474,Seafood,3.75,Vietnam,Bowl
+473,Miso,4.5,Japan,Bowl
+472,No keyword,3.75,USA,Bowl
+471,No keyword,1.5,USA,Pack
+470,Chicken,3.25,USA,Pack
+469,Chicken,3.5,USA,Pack
+468,Spicy,3.75,South Korea,Pack
+467,Spicy,1.75,Vietnam,Pack
+467,Seafood,1.75,Vietnam,Pack
+466,Beef,3.5,Vietnam,Bowl
+465,Spicy,2.75,USA,Bowl
+465,Seafood,2.75,USA,Bowl
+464,No keyword,3.25,Thailand,Pack
+463,No keyword,3.0,South Korea,Pack
+462,Seafood,3.5,USA,Pack
+461,Spicy,3.5,South Korea,Pack
+461,Beef,3.5,South Korea,Pack
+460,No keyword,5.0,Japan,Bowl
+459,Chicken,3.0,USA,Pack
+458,Beef,3.75,Taiwan,Bowl
+457,No keyword,4.5,Malaysia,Pack
+456,Pork,3.75,Taiwan,Bowl
+455,No keyword,0.25,China,Cup
+454,No keyword,1.5,USA,Pack
+453,Chicken,3.25,USA,Bowl
+452,No keyword,4.0,Japan,Pack
+451,No keyword,4.0,Japan,Bowl
+450,No keyword,3.25,South Korea,Pack
+449,Beef,4.25,Taiwan,Pack
+448,Chicken,3.75,Taiwan,Bowl
+447,No keyword,4.75,Vietnam,Pack
+446,No keyword,2.25,Hong Kong,Bowl
+445,No keyword,2.25,Taiwan,Pack
+444,Chicken,3.25,South Korea,Pack
+443,Chicken,4.0,Philippines,Pack
+442,No keyword,4.5,South Korea,Pack
+441,Seafood,3.75,South Korea,Pack
+440,Spicy,2.75,USA,Cup
+440,Beef,2.75,USA,Cup
+439,Seafood,3.0,Thailand,Bowl
+439,Curry / Tom yum,3.0,Thailand,Bowl
+438,Beef,3.75,South Korea,Bowl
+437,Spicy,3.25,South Korea,Bowl
+436,Beef,3.75,Taiwan,Bowl
+435,No keyword,4.25,Indonesia,Pack
+434,No keyword,4.5,Indonesia,Pack
+433,No keyword,3.25,Philippines,Bowl
+432,Seafood,2.5,Taiwan,Bowl
+431,No keyword,2.75,Taiwan,Pack
+430,No keyword,5.0,Philippines,Pack
+429,Chicken,3.75,Philippines,Pack
+428,Chicken,3.75,China,Other
+427,No keyword,5.0,Singapore,Pack
+426,Chicken,3.0,Vietnam,Pack
+425,Seafood,4.5,USA,Pack
+424,No keyword,3.25,Taiwan,Pack
+423,No keyword,3.0,South Korea,Cup
+422,No keyword,4.0,Vietnam,Bowl
+421,No keyword,2.75,Japan,Bowl
+420,Beef,3.5,USA,Cup
+419,No keyword,4.25,Japan,Bowl
+418,No keyword,3.75,Taiwan,Pack
+417,Spicy,3.5,Vietnam,Pack
+417,Beef,3.5,Vietnam,Pack
+416,Chicken,3.75,USA,Cup
+415,Beef,3.75,Taiwan,Bowl
+414,Beef,2.5,Hong Kong,Pack
+413,No keyword,4.25,Taiwan,Pack
+412,No keyword,4.125,Japan,Bowl
+411,No keyword,3.25,Thailand,Bowl
+410,No keyword,3.75,Philippines,Pack
+409,Chicken,4.0,Philippines,Pack
+408,Spicy,2.25,Vietnam,Pack
+408,Seafood,2.25,Vietnam,Pack
+407,No keyword,3.5,South Korea,Cup
+406,Beef,3.75,Vietnam,Pack
+405,No keyword,3.25,Malaysia,Pack
+404,No keyword,3.75,Vietnam,Pack
+403,Seafood,2.25,USA,Cup
+402,No keyword,3.0,Hong Kong,Bowl
+401,No keyword,4.25,Japan,Bowl
+400,Seafood,4.25,Hong Kong,Cup
+400,Curry / Tom yum,4.25,Hong Kong,Cup
+399,Spicy,3.75,South Korea,Cup
+399,Seafood,3.75,South Korea,Cup
+398,Beef,3.75,South Korea,Bowl
+397,No keyword,3.0,Philippines,Cup
+396,Spicy,4.25,Vietnam,Bowl
+396,Seafood,4.25,Vietnam,Bowl
+396,Curry / Tom yum,4.25,Vietnam,Bowl
+395,No keyword,3.0,South Korea,Cup
+394,Spicy,3.5,South Korea,Cup
+393,No keyword,2.0,China,Tray
+392,No keyword,5.0,Japan,Tray
+391,No keyword,4.25,Japan,Pack
+390,Curry / Tom yum,4.0,Japan,Bowl
+389,Curry / Tom yum,2.75,Thailand,Pack
+388,No keyword,2.75,USA,Cup
+387,Beef,3.75,USA,Bowl
+386,Seafood,0.0,USA,Tray
+386,Pork,0.0,USA,Tray
+385,Spicy,1.25,Taiwan,Bowl
+385,Beef,1.25,Taiwan,Bowl
+384,No keyword,4.0,Japan,Pack
+383,Chicken,2.75,Philippines,Pack
+382,Chicken,2.5,Philippines,Pack
+381,Beef,4.25,Vietnam,Pack
+380,No keyword,3.75,South Korea,Tray
+379,No keyword,2.5,USA,Tray
+378,Spicy,3.75,Taiwan,Bowl
+378,Beef,3.75,Taiwan,Bowl
+377,Chicken,4.0,Hong Kong,Bowl
+376,No keyword,2.75,Hong Kong,Bowl
+375,Beef,0.5,Vietnam,Pack
+374,Seafood,3.75,Vietnam,Pack
+373,Chicken,2.75,USA,Cup
+372,Spicy,0.5,Canada,Bowl
+371,No keyword,3.75,USA,Tray
+370,No keyword,5.0,Hong Kong,Pack
+369,No keyword,3.75,South Korea,Tray
+368,Spicy,3.5,Thailand,Cup
+368,Pork,3.5,Thailand,Cup
+367,Chicken,3.25,Vietnam,Pack
+366,No keyword,2.75,Philippines,Pack
+365,No keyword,3.25,Singapore,Cup
+364,Beef,2.5,Hong Kong,Bowl
+363,Pork,3.5,Japan,Pack
+362,Spicy,4.5,Vietnam,Pack
+362,Seafood,4.5,Vietnam,Pack
+361,Pork,1.25,USA,Bowl
+360,Chicken,2.5,USA,Cup
+359,Spicy,3.75,USA,Bowl
+359,Beef,3.75,USA,Bowl
+358,Spicy,3.75,Hong Kong,Pack
+358,Pork,3.75,Hong Kong,Pack
+357,No keyword,4.0,Philippines,Pack
+356,Beef,2.75,USA,Pack
+355,No keyword,2.5,South Korea,Bowl
+354,Chicken,3.0,USA,Cup
+353,Spicy,3.25,USA,Pack
+352,Spicy,2.75,USA,Pack
+351,Beef,3.0,USA,Pack
+350,Seafood,3.5,USA,Bowl
+349,No keyword,3.25,South Korea,Bowl
+348,Spicy,3.5,South Korea,Bowl
+347,No keyword,1.75,Taiwan,Pack
+346,Spicy,3.125,South Korea,Bowl
+346,Chicken,3.125,South Korea,Bowl
+345,No keyword,3.5,Japan,Pack
+344,Spicy,3.75,South Korea,Pack
+343,No keyword,4.5,Indonesia,Pack
+342,No keyword,3.5,South Korea,Bowl
+341,No keyword,3.75,Vietnam,Pack
+340,No keyword,4.0,Japan,Pack
+339,Spicy,4.5,Philippines,Pack
+338,Chicken,2.25,USA,Cup
+337,Chicken,5.0,USA,Pack
+336,No keyword,3.5,South Korea,Pack
+335,Spicy,3.5,Japan,Bowl
+335,Beef,3.5,Japan,Bowl
+334,Beef,2.125,USA,Cup
+333,Seafood,2.25,USA,Cup
+332,No keyword,3.75,South Korea,Cup
+331,No keyword,4.5,Thailand,Bowl
+330,Chicken,3.25,Vietnam,Pack
+329,Beef,3.5,Thailand,Bowl
+328,No keyword,4.5,South Korea,Bowl
+327,No keyword,3.5,Vietnam,Pack
+326,Chicken,4.0,Thailand,Bowl
+326,Curry / Tom yum,4.0,Thailand,Bowl
+325,Pork,3.5,Thailand,Bowl
+324,Spicy,3.5,South Korea,Bowl
+324,Seafood,3.5,South Korea,Bowl
+323,Spicy,3.5,South Korea,Cup
+322,Seafood,3.75,Taiwan,Bowl
+321,Spicy,4.75,Thailand,Bowl
+321,Beef,4.75,Thailand,Bowl
+320,Spicy,4.0,USA,Pack
+320,Chicken,4.0,USA,Pack
+319,No keyword,3.75,USA,Pack
+318,Beef,3.25,Taiwan,Bowl
+317,No keyword,4.0,USA,Tray
+316,Pork,3.5,Taiwan,Bowl
+315,Spicy,2.75,Taiwan,Bowl
+315,Beef,2.75,Taiwan,Bowl
+314,No keyword,2.5,South Korea,Tray
+313,Seafood,4.25,South Korea,Tray
+312,No keyword,1.75,Philippines,Bowl
+311,No keyword,2.0,Vietnam,Pack
+310,Beef,2.5,Philippines,Pack
+309,Beef,3.75,South Korea,Tray
+308,Chicken,3.75,USA,Pack
+307,Curry / Tom yum,2.75,Thailand,Cup
+306,No keyword,3.75,South Korea,Tray
+305,Beef,3.75,Philippines,Bowl
+304,Beef,3.5,Thailand,Bowl
+303,Chicken,3.25,South Korea,Tray
+302,Beef,3.75,South Korea,Bowl
+301,No keyword,4.5,China,Bowl
+300,No keyword,5.0,Taiwan,Pack
+299,Chicken,3.75,Philippines,Bowl
+298,Spicy,2.75,South Korea,Pack
+297,Spicy,3.25,South Korea,Tray
+296,No keyword,3.25,Hong Kong,Cup
+295,No keyword,4.5,Japan,Bowl
+294,Seafood,3.75,South Korea,Pack
+293,No keyword,0.0,Taiwan,Bowl
+292,No keyword,3.75,South Korea,Pack
+291,No keyword,3.0,South Korea,Bowl
+290,Spicy,3.0,Hong Kong,Pack
+290,Beef,3.0,Hong Kong,Pack
+289,No keyword,2.0,South Korea,Pack
+288,Beef,3.25,South Korea,Pack
+287,No keyword,3.75,South Korea,Cup
+286,No keyword,4.0,Japan,Tray
+285,Chicken,4.5,Hong Kong,Pack
+284,Seafood,4.5,Hong Kong,Cup
+283,Spicy,4.0,South Korea,Cup
+282,No keyword,4.25,Hong Kong,Pack
+281,Spicy,3.0,Thailand,Cup
+280,No keyword,4.0,South Korea,Tray
+279,Seafood,3.75,South Korea,Tray
+278,No keyword,3.0,USA,Pack
+277,Beef,4.0,Vietnam,Pack
+276,Spicy,3.25,Thailand,Pack
+276,Curry / Tom yum,3.25,Thailand,Pack
+275,Seafood,3.75,Thailand,Cup
+275,Curry / Tom yum,3.75,Thailand,Cup
+274,No keyword,4.0,Taiwan,Pack
+273,Pork,2.5,Thailand,Pack
+273,Curry / Tom yum,2.5,Thailand,Pack
+272,Chicken,3.5,Vietnam,Pack
+271,Spicy,3.5,South Korea,Pack
+270,Pork,2.0,Taiwan,Pack
+269,Spicy,3.5,South Korea,Bowl
+269,Seafood,3.5,South Korea,Bowl
+268,Spicy,3.5,USA,Cup
+268,Chicken,3.5,USA,Cup
+267,Pork,2.0,Thailand,Cup
+266,Seafood,4.0,Vietnam,Pack
+265,Chicken,3.5,USA,Cup
+264,Spicy,3.75,Vietnam,Pack
+264,Seafood,3.75,Vietnam,Pack
+263,Chicken,1.5,USA,Tray
+262,Beef,3.75,Vietnam,Pack
+261,Chicken,3.75,Vietnam,Pack
+260,Spicy,3.5,USA,Bowl
+260,Seafood,3.5,USA,Bowl
+259,Seafood,4.0,Vietnam,Pack
+258,Seafood,3.25,Thailand,Cup
+258,Curry / Tom yum,3.25,Thailand,Cup
+257,Beef,3.5,USA,Cup
+256,Seafood,3.5,USA,Cup
+255,Spicy,3.75,Thailand,Cup
+255,Seafood,3.75,Thailand,Cup
+254,Spicy,4.0,Vietnam,Pack
+253,Spicy,4.25,USA,Bowl
+253,Seafood,4.25,USA,Bowl
+252,Chicken,3.25,USA,Pack
+251,Beef,3.5,USA,Pack
+250,No keyword,3.75,Taiwan,Pack
+249,Spicy,3.75,Taiwan,Pack
+249,Beef,3.75,Taiwan,Pack
+248,No keyword,4.75,Singapore,Pack
+247,No keyword,3.0,Japan,Pack
+246,Pork,3.0,Thailand,Pack
+245,No keyword,3.75,South Korea,Pack
+244,No keyword,4.75,Japan,Tray
+243,Spicy,4.5,Japan,Pack
+242,No keyword,2.0,Thailand,Bowl
+241,Spicy,4.0,USA,Tray
+241,Beef,4.0,USA,Tray
+240,No keyword,4.5,Japan,Bowl
+239,No keyword,1.75,South Korea,Pack
+238,No keyword,4.0,USA,Bowl
+237,Spicy,3.0,Singapore,Bowl
+237,Seafood,3.0,Singapore,Bowl
+236,Spicy,5.0,Singapore,Pack
+235,Curry / Tom yum,4.25,Singapore,Pack
+234,Seafood,3.75,Japan,Pack
+233,Curry / Tom yum,3.5,Singapore,Bowl
+232,Beef,5.0,Indonesia,Pack
+231,Chicken,4.5,Indonesia,Pack
+230,No keyword,3.75,Philippines,Bowl
+229,Chicken,3.75,Japan,Pack
+228,No keyword,2.0,Vietnam,Bowl
+227,No keyword,1.75,Philippines,Pack
+226,No keyword,4.0,USA,Tray
+225,No keyword,3.75,South Korea,Pack
+224,Pork,2.75,Thailand,Bowl
+223,No keyword,4.25,Singapore,Bowl
+222,No keyword,3.0,Japan,Pack
+221,Beef,3.75,USA,Pack
+220,No keyword,3.0,Taiwan,Pack
+219,No keyword,2.75,South Korea,Pack
+218,Chicken,3.0,USA,Tray
+217,Spicy,4.0,South Korea,Bowl
+216,Chicken,2.75,USA,Cup
+215,Chicken,2.0,USA,Tray
+214,Beef,2.0,USA,Tray
+213,Spicy,4.0,USA,Bowl
+212,Chicken,3.75,USA,Tray
+211,Pork,3.5,Vietnam,Tray
+210,No keyword,2.5,China,Pack
+209,Beef,3.0,USA,Bowl
+208,Seafood,4.25,China,Pack
+207,No keyword,3.5,USA,Pack
+206,No keyword,3.0,South Korea,Bowl
+205,Beef,4.5,USA,Pack
+204,Spicy,2.5,USA,Bowl
+204,Seafood,2.5,USA,Bowl
+203,Spicy,2.0,USA,Bowl
+202,Spicy,3.25,USA,Bowl
+201,Beef,3.5,USA,Bowl
+200,Spicy,4.5,USA,Bowl
+200,Chicken,4.5,USA,Bowl
+199,No keyword,2.0,South Korea,Pack
+198,No keyword,4.25,Japan,Bowl
+197,Spicy,2.25,South Korea,Tray
+196,No keyword,1.5,India,Cup
+195,No keyword,3.0,Japan,Pack
+194,Chicken,3.5,Vietnam,Pack
+193,Seafood,2.5,Thailand,Bowl
+193,Curry / Tom yum,2.5,Thailand,Bowl
+192,No keyword,4.25,South Korea,Pack
+191,No keyword,3.25,Taiwan,Pack
+190,No keyword,2.9,Malaysia,Pack
+189,No keyword,3.0,India,Cup
+188,No keyword,4.0,South Korea,Pack
+187,No keyword,4.0,South Korea,Pack
+186,No keyword,3.5,South Korea,Pack
+185,No keyword,3.75,Japan,Bowl
+184,No keyword,3.75,Japan,Pack
+183,Spicy,2.0,USA,Bowl
+183,Chicken,2.0,USA,Bowl
+182,Spicy,3.25,Japan,Pack
+181,No keyword,2.0,China,Pack
+180,No keyword,4.75,Japan,Tray
+179,Spicy,3.0,Thailand,Pack
+178,No keyword,2.0,Thailand,Pack
+177,Beef,3.75,Vietnam,Pack
+176,Pork,4.125,South Korea,Tray
+175,No keyword,3.0,South Korea,Pack
+174,Chicken,0.25,Philippines,Pack
+173,Seafood,1.5,Taiwan,Pack
+172,Curry / Tom yum,3.75,Thailand,Pack
+171,Seafood,3.75,South Korea,Pack
+170,No keyword,3.5,Japan,Pack
+169,Seafood,2.25,South Korea,Pack
+168,No keyword,3.75,Japan,Bowl
+167,No keyword,2.5,Thailand,Pack
+166,No keyword,3.25,USA,Pack
+165,No keyword,3.5,Hong Kong,Pack
+164,Beef,3.75,Taiwan,Pack
+163,Chicken,3.5,Vietnam,Pack
+162,No keyword,3.75,Japan,Pack
+161,No keyword,0.0,South Korea,Pack
+160,No keyword,1.5,Japan,Bowl
+159,Spicy,1.75,Thailand,Pack
+158,Pork,2.5,Thailand,Cup
+157,No keyword,2.0,Philippines,Cup
+156,Spicy,3.0,USA,Cup
+156,Seafood,3.0,USA,Cup
+155,No keyword,4.75,Philippines,Pack
+154,Chicken,1.75,USA,Cup
+153,Seafood,1.75,USA,Cup
+152,No keyword,4.5,Taiwan,Pack
+151,Miso,3.0,Japan,Pack
+150,Spicy,4.25,South Korea,Bowl
+150,Seafood,4.25,South Korea,Bowl
+149,No keyword,4.0,Japan,Bowl
+148,No keyword,3.75,Japan,Pack
+147,No keyword,5.0,Japan,Pack
+146,No keyword,2.5,Thailand,Pack
+145,No keyword,3.5,Japan,Pack
+144,Spicy,3.5,South Korea,Pack
+143,No keyword,2.75,Thailand,Pack
+142,Beef,4.5,USA,Tray
+141,Seafood,2.5,South Korea,Pack
+140,No keyword,5.0,Thailand,Pack
+139,Beef,1.75,China,Pack
+138,Seafood,3.0,Taiwan,Other
+137,Chicken,1.75,USA,Bowl
+136,Seafood,5.0,Thailand,Pack
+136,Curry / Tom yum,5.0,Thailand,Pack
+135,Seafood,3.25,Taiwan,Pack
+134,No keyword,2.25,South Korea,Bowl
+133,Spicy,0.0,China,Pack
+132,Beef,3.5,Taiwan,Pack
+131,Chicken,3.25,Taiwan,Pack
+130,Miso,3.5,Japan,Pack
+129,No keyword,3.5,South Korea,Pack
+128,No keyword,0.1,Thailand,Pack
+127,No keyword,2.8,Vietnam,Pack
+126,No keyword,1.5,Thailand,Pack
+125,No keyword,3.0,Japan,Pack
+124,No keyword,5.0,Japan,Tray
+123,Pork,3.7,Thailand,Pack
+122,Seafood,4.0,Hong Kong,Pack
+121,Curry / Tom yum,4.0,South Korea,Pack
+120,Beef,4.0,South Korea,Pack
+119,Chicken,3.4,Taiwan,Pack
+119,Pork,3.4,Taiwan,Pack
+118,No keyword,3.75,South Korea,Pack
+117,No keyword,4.0,South Korea,Pack
+116,No keyword,3.6,Thailand,Pack
+115,Miso,2.8,South Korea,Pack
+114,Spicy,2.9,South Korea,Pack
+113,No keyword,4.0,South Korea,Pack
+112,No keyword,3.75,South Korea,Pack
+111,Spicy,3.25,South Korea,Pack
+111,Seafood,3.25,South Korea,Pack
+110,Chicken,1.5,Philippines,Pack
+109,No keyword,3.1,Thailand,Pack
+108,No keyword,2.0,USA,Bowl
+107,No keyword,1.1,South Korea,Pack
+106,Curry / Tom yum,0.5,Thailand,Pack
+105,No keyword,5.0,Indonesia,Pack
+104,Chicken,2.0,USA,Pack
+103,No keyword,3.0,Taiwan,Pack
+102,No keyword,1.5,Indonesia,Pack
+101,Chicken,4.25,Taiwan,Pack
+100,Beef,2.85,Taiwan,Pack
+99,No keyword,2.75,Taiwan,Pack
+98,No keyword,2.5,Taiwan,Pack
+97,Seafood,2.5,Vietnam,Pack
+96,Pork,3.75,Vietnam,Pack
+95,Beef,1.0,Taiwan,Pack
+94,Chicken,2.5,Thailand,Pack
+93,No keyword,4.5,Philippines,Pack
+92,Seafood,2.0,Thailand,Bowl
+92,Curry / Tom yum,2.0,Thailand,Bowl
+91,No keyword,2.75,Vietnam,Pack
+90,No keyword,2.3,China,Pack
+89,Pork,3.2,Taiwan,Pack
+88,Chicken,3.25,South Korea,Pack
+87,Seafood,2.75,Thailand,Pack
+87,Curry / Tom yum,2.75,Thailand,Pack
+86,No keyword,3.65,Taiwan,Pack
+85,No keyword,3.75,Japan,Pack
+84,No keyword,1.8,South Korea,Pack
+83,Spicy,2.0,Japan,Pack
+82,Miso,2.75,Japan,Pack
+81,Spicy,3.5,Taiwan,Pack
+81,Beef,3.5,Taiwan,Pack
+80,Chicken,3.5,Taiwan,Pack
+79,No keyword,3.25,Japan,Pack
+78,Seafood,2.5,Japan,Pack
+77,No keyword,3.25,Japan,Pack
+76,No keyword,2.5,Indonesia,Pack
+75,No keyword,4.5,Indonesia,Pack
+74,No keyword,4.0,Japan,Pack
+73,Beef,3.5,Japan,Pack
+72,Pork,3.5,Japan,Pack
+71,No keyword,2.5,Japan,Pack
+70,Seafood,4.0,Japan,Pack
+69,Spicy,1.75,China,Pack
+68,No keyword,4.0,Taiwan,Pack
+67,Spicy,2.0,USA,Pack
+67,Seafood,2.0,USA,Pack
+66,Pork,4.0,USA,Pack
+65,No keyword,2.5,USA,Pack
+64,Chicken,3.5,USA,Pack
+63,Chicken,3.0,Japan,Bowl
+62,No keyword,1.5,India,Pack
+61,Curry / Tom yum,2.5,India,Pack
+60,No keyword,2.0,India,Pack
+59,Chicken,3.5,India,Pack
+58,Seafood,3.0,Taiwan,Pack
+57,Spicy,3.0,Hong Kong,Tray
+56,No keyword,1.0,Hong Kong,Pack
+55,Pork,1.0,China,Pack
+54,Spicy,3.0,China,Pack
+54,Seafood,3.0,China,Pack
+53,Chicken,2.0,Indonesia,Cup
+52,Chicken,4.0,Indonesia,Pack
+52,Curry / Tom yum,4.0,Indonesia,Pack
+51,Chicken,5.0,Indonesia,Pack
+50,No keyword,5.0,Indonesia,Pack
+49,Spicy,4.5,Indonesia,Pack
+48,Seafood,3.0,Indonesia,Pack
+47,Chicken,5.0,Indonesia,Pack
+46,No keyword,3.0,Indonesia,Pack
+45,No keyword,5.0,Indonesia,Pack
+44,Chicken,4.25,Indonesia,Pack
+43,No keyword,0.0,Taiwan,Bowl
+42,Chicken,2.75,Vietnam,Pack
+41,Pork,0.5,Thailand,Bowl
+40,Spicy,3.0,Philippines,Pack
+39,No keyword,3.0,Philippines,Bowl
+38,No keyword,3.0,Philippines,Pack
+37,Spicy,3.0,Philippines,Pack
+36,No keyword,3.0,Philippines,Pack
+35,No keyword,3.0,Thailand,Pack
+34,Seafood,2.0,USA,Pack
+33,No keyword,3.75,Singapore,Pack
+32,No keyword,3.5,Singapore,Pack
+31,No keyword,4.0,Japan,Tray
+30,No keyword,1.0,Japan,Pack
+29,Seafood,3.5,Thailand,Bowl
+29,Curry / Tom yum,3.5,Thailand,Bowl
+28,No keyword,5.0,Japan,Pack
+27,Curry / Tom yum,4.0,Japan,Pack
+26,No keyword,4.0,Japan,Pack
+25,Spicy,3.0,Japan,Pack
+24,Spicy,2.0,Japan,Pack
+24,Seafood,2.0,Japan,Pack
+23,Chicken,4.5,USA,Pack
+22,No keyword,3.75,South Korea,Pack
+21,No keyword,4.0,South Korea,Pack
+20,Spicy,3.5,South Korea,Pack
+20,Seafood,3.5,South Korea,Pack
+19,No keyword,4.0,South Korea,Pack
+18,Spicy,3.5,South Korea,Pack
+17,No keyword,2.5,Philippines,Pack
+16,Spicy,3.5,South Korea,Pack
+15,No keyword,2.5,South Korea,Pack
+14,Spicy,3.5,South Korea,Pack
+13,No keyword,5.0,Japan,Pack
+12,Seafood,2.5,Japan,Pack
+11,Chicken,2.0,South Korea,Pack
+10,Beef,1.5,USA,Pack
+9,No keyword,2.0,South Korea,Cup
+8,Beef,3.0,Taiwan,Pack
+7,Pork,1.0,Vietnam,Pack
+6,No keyword,2.5,Vietnam,Pack
+5,No keyword,3.5,Vietnam,Bowl
+4,No keyword,1.0,Thailand,Pack
+3,Seafood,2.0,Thailand,Pack
+3,Curry / Tom yum,2.0,Thailand,Pack
+2,Spicy,2.0,Thailand,Pack
+2,Curry / Tom yum,2.0,Thailand,Pack
+1,Miso,0.5,USA,Pack
